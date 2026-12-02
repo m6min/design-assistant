@@ -17,7 +17,9 @@ class HybridRetriever:
         return dedupe_by_group(fused, self.max_per_group)[:limit]
 
 
-def dedupe_by_group(items: list[RetrievedPrinciple], max_per_group: int) -> list[RetrievedPrinciple]:
+def dedupe_by_group(
+    items: list[RetrievedPrinciple], max_per_group: int
+) -> list[RetrievedPrinciple]:
     counts: dict[str, int] = {}
     out: list[RetrievedPrinciple] = []
     for item in items:

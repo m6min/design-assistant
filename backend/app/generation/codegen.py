@@ -29,6 +29,8 @@ def generate_code(
         f"Principles:\n{format_principles(principles)}",
     ]
     if is_edit:
-        parts.append(f"Existing HTML:\n{existing_html or ''}\n\nExisting CSS:\n{existing_css or ''}")
+        parts.append(
+            f"Existing HTML:\n{existing_html or ''}\n\nExisting CSS:\n{existing_css or ''}"
+        )
 
     return llm.generate_structured(system, "\n\n".join(parts), GeneratedDesign)
