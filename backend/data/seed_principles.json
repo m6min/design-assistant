@@ -1,0 +1,14 @@
+[
+  {
+    "id": "seed-typo-001",
+    "source_title": "Editorial notes",
+    "url": "https://example.com/line-length",
+    "section": "Line length",
+    "principle_text": "Body text line length should be roughly 45-75 characters.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "Long-form reading text",
+    "exceptions": "Buttons, short labels",
+    "tags": ["typography", "readability"],
+    "source_family": "editorial"
+  }
+]

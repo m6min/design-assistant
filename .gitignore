@@ -1,1 +1,18 @@
 roadmap.md
+AGENTS.md
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment
+.env
+backend/.env
+
+# Raw downloaded data
+backend/data/raw/*
+!backend/data/raw/.gitkeep

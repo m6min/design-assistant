@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design Assistant</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Design Assistant</h1>
+
+    <div class="tabs" role="tablist">
+      <button type="button" class="tab active" data-mode="generate" role="tab" aria-selected="true">Create new</button>
+      <button type="button" class="tab" data-mode="edit" role="tab" aria-selected="false">Edit code</button>
+    </div>
+
+    <form id="design-form">
+      <label for="prompt">Describe the interface</label>
+      <textarea id="prompt" name="prompt" rows="4" required placeholder="e.g. Design a minimal book review feed for mobile and desktop."></textarea>
+
+      <div id="edit-fields" hidden>
+        <label for="existing-html">Existing HTML</label>
+        <textarea id="existing-html" name="html" rows="5"></textarea>
+
+        <label for="existing-css">Existing CSS</label>
+        <textarea id="existing-css" name="css" rows="5"></textarea>
+      </div>
+
+      <button type="submit">Generate</button>
+    </form>
+
+    <p id="status" role="status"></p>
+
+    <section class="preview-section">
+      <div class="preview-controls">
+        <button type="button" data-width="375px">Mobile (375px)</button>
+        <button type="button" data-width="100%">Desktop</button>
+      </div>
+      <iframe id="preview" title="Preview" sandbox></iframe>
+    </section>
+
+    <section id="decisions" aria-label="Design decisions"></section>
+    <section id="sources" aria-label="Sources"></section>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

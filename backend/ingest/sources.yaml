@@ -1,0 +1,14 @@
+# Knowledge-base sources. English-only. Verify license before adding.
+sources:
+  - id: govuk-design-system
+    family: govuk
+    url: https://design-system.service.gov.uk/
+    license: "OGL v3 / MIT"
+    checked_at: null
+    pages: []
+  - id: wcag-22
+    family: wcag
+    url: https://www.w3.org/TR/WCAG22/
+    license: "W3C Document License"
+    checked_at: null
+    pages: []
