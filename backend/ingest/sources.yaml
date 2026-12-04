@@ -4,8 +4,14 @@ sources:
     family: govuk
     url: https://design-system.service.gov.uk/
     license: "OGL v3 / MIT"
-    checked_at: null
-    pages: []
+    checked_at: "2026-12-04"
+    pages:
+      - https://design-system.service.gov.uk/styles/type-scale/
+      - https://design-system.service.gov.uk/styles/headings/
+      - https://design-system.service.gov.uk/styles/paragraphs/
+      - https://design-system.service.gov.uk/styles/layout/
+      - https://design-system.service.gov.uk/styles/colour/
+      - https://design-system.service.gov.uk/styles/spacing/
   - id: wcag-22
     family: wcag
     url: https://www.w3.org/TR/WCAG22/

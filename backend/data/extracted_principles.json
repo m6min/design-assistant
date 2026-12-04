@@ -1,0 +1,471 @@
+[
+  {
+    "id": "govuk-001",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/type-scale/",
+    "section": "Introduction",
+    "principle_text": "Increase text size on small screens to improve legibility and accessibility.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "accessibility",
+      "responsive"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-002",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/type-scale/",
+    "section": "Introduction",
+    "principle_text": "Use a consistent type scale of font sizes and line heights across all typographic styles to ensure readability on different devices.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "readability",
+      "consistency"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-003",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/type-scale/",
+    "section": "Introduction",
+    "principle_text": "When creating new components, start with existing typography styles; if a new style is needed, align it with a point on the established type scale.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "design_process",
+      "consistency"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-004",
+    "source_title": "govuk-design-system - How it works",
+    "url": "https://design-system.service.gov.uk/styles/type-scale/",
+    "section": "How it works",
+    "principle_text": "Maintain a consistent vertical rhythm by using line heights that are multiples of a base unit.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "vertical rhythm",
+      "readability"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-005",
+    "source_title": "govuk-design-system - How it works",
+    "url": "https://design-system.service.gov.uk/styles/type-scale/",
+    "section": "How it works",
+    "principle_text": "Prefer relative units such as em or rem for type sizing to ensure better scalability when zoomed or magnified.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "responsive design",
+      "accessibility"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-006",
+    "source_title": "govuk-design-system - Responsive behaviour",
+    "url": "https://design-system.service.gov.uk/styles/type-scale/",
+    "section": "Responsive behaviour",
+    "principle_text": "Adjust the type scale responsively based on screen size.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "typography"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-007",
+    "source_title": "govuk-design-system - Responsive behaviour",
+    "url": "https://design-system.service.gov.uk/styles/type-scale/",
+    "section": "Responsive behaviour",
+    "principle_text": "Use the large-screen type scale for screens wider than the tablet breakpoint (640px).",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "screen width > 640px",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "typography",
+      "breakpoint"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-008",
+    "source_title": "govuk-design-system - Using the type scale in your own CSS",
+    "url": "https://design-system.service.gov.uk/styles/type-scale/",
+    "section": "Using the type scale in your own CSS",
+    "principle_text": "Use a predefined type scale to ensure consistent typography across the interface.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "consistency",
+      "type scale"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-009",
+    "source_title": "govuk-design-system - Using the type scale in your own CSS",
+    "url": "https://design-system.service.gov.uk/styles/type-scale/",
+    "section": "Using the type scale in your own CSS",
+    "principle_text": "Provide options to adjust font weight, enable tabular font spacing, and override line height when applying the type scale.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when customizing typography for custom elements or components",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "customization",
+      "font weight",
+      "line height",
+      "tabular spacing"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-010",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/headings/",
+    "section": "Introduction",
+    "principle_text": "Use semantic heading tags (e.g., <h1>, <h2>, etc.) to mark headings on a page.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "semantic HTML",
+      "accessibility",
+      "structure"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-011",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/headings/",
+    "section": "Introduction",
+    "principle_text": "Style headings consistently to maintain a clear content hierarchy.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "consistency",
+      "typography"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-012",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/headings/",
+    "section": "Introduction",
+    "principle_text": "Follow the natural heading level hierarchy (h1 > h2 > h3…) and the corresponding visual styles.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "hierarchy",
+      "accessibility"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-013",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/headings/",
+    "section": "Introduction",
+    "principle_text": "If the heading hierarchy is altered for visual balance, conduct accessibility testing before deployment.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when deviating from the standard heading order",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "testing",
+      "visual design"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-014",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/headings/",
+    "section": "Introduction",
+    "principle_text": "Write all headings in sentence case.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "writing style",
+      "consistency"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-015",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/headings/",
+    "section": "Introduction",
+    "principle_text": "For pages with long‑form content, start with a larger heading size for the main heading and scale down for subheadings.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when the page contains extensive long‑form content",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "layout"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-016",
+    "source_title": "govuk-design-system - Headings with captions",
+    "url": "https://design-system.service.gov.uk/styles/headings/",
+    "section": "Headings with captions",
+    "principle_text": "Use a heading with a caption above it to make clear that a page belongs to a larger section or group.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When indicating that a page is part of a larger section or group",
+    "exceptions": "",
+    "tags": [
+      "headings",
+      "captions",
+      "information hierarchy"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-017",
+    "source_title": "govuk-design-system - Headings with captions",
+    "url": "https://design-system.service.gov.uk/styles/headings/",
+    "section": "Headings with captions",
+    "principle_text": "If the caption should be considered part of the page heading, nest the caption within the <h1> element.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When the caption is semantically part of the page heading",
+    "exceptions": "",
+    "tags": [
+      "headings",
+      "captions",
+      "semantic markup"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-018",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/paragraphs/",
+    "section": "Introduction",
+    "principle_text": "Use typographic hierarchy, such as lead paragraphs and smaller body copy, to convey content hierarchy.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When structuring page content.",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "hierarchy"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-019",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/paragraphs/",
+    "section": "Introduction",
+    "principle_text": "Set the default paragraph font size to 19px.",
+    "principle_type": "style_preference",
+    "applies_when": "For body text in standard layouts.",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "default"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-020",
+    "source_title": "govuk-design-system - Lead paragraph",
+    "url": "https://design-system.service.gov.uk/styles/paragraphs/",
+    "section": "Lead paragraph",
+    "principle_text": "Place a lead paragraph at the top of a page to summarise the content.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "content hierarchy"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-021",
+    "source_title": "govuk-design-system - Lead paragraph",
+    "url": "https://design-system.service.gov.uk/styles/paragraphs/",
+    "section": "Lead paragraph",
+    "principle_text": "Lead paragraphs should use 24px type on desktop.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "typography"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-022",
+    "source_title": "govuk-design-system - Lead paragraph",
+    "url": "https://design-system.service.gov.uk/styles/paragraphs/",
+    "section": "Lead paragraph",
+    "principle_text": "Use only one lead paragraph per page.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "content hierarchy"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-023",
+    "source_title": "govuk-design-system - Body small",
+    "url": "https://design-system.service.gov.uk/styles/paragraphs/",
+    "section": "Body small",
+    "principle_text": "Use the smaller paragraph font size (16px) sparingly; the majority of body copy should use the standard 19px size.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-024",
+    "source_title": "govuk-design-system - Screen size",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Screen size",
+    "principle_text": "Design for small screens first, using a single‑column layout as the base.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "mobile-first",
+      "layout"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-025",
+    "source_title": "govuk-design-system - Screen size",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Screen size",
+    "principle_text": "Limit line length to about 75 characters; use two‑thirds or two‑thirds‑and‑one‑third column layouts to keep lines short and improve readability on desktop.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "For most page types on desktop or wider screens",
+    "exceptions": "",
+    "tags": [
+      "typography",
+      "readability",
+      "layout"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-026",
+    "source_title": "govuk-design-system - Screen size",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Screen size",
+    "principle_text": "Do not assume specific devices; design for a range of screen sizes rather than targeting particular devices.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "device-agnostic"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  },
+  {
+    "id": "govuk-027",
+    "source_title": "govuk-design-system - Screen size",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Screen size",
+    "principle_text": "Set a default maximum page width of 1020 px, but allow wider widths when content requires it.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "layout",
+      "width"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-04",
+    "review_status": "approved"
+  }
+]
