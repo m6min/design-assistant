@@ -1,11 +1,15 @@
 """Thin LLM client layer. Swap providers without touching the rest of the app."""
+import json
 from typing import Protocol, TypeVar
 
+from openai import OpenAI
 from pydantic import BaseModel
 
 from app.core.config import Settings
 
 T = TypeVar("T", bound=BaseModel)
+
+GROQ_BASE_URL = "https://api.groq.com/openai/v1"
 
 
 class LLMClient(Protocol):
@@ -21,8 +25,37 @@ class FakeLLMClient:
         return schema.model_validate(schema.fake_example())  # type: ignore[attr-defined]
 
 
+class GroqLLMClient:
+    """Groq client using OpenAI-compatible JSON mode + Pydantic validation."""
+
+    def __init__(self, api_key: str, model: str) -> None:
+        if not api_key:
+            raise ValueError("LLM_API_KEY is required when LLM_PROVIDER=groq")
+        self._client = OpenAI(api_key=api_key, base_url=GROQ_BASE_URL)
+        self._model = model
+
+    def generate_structured(self, system: str, user: str, schema: type[T]) -> T:
+        schema_json = json.dumps(schema.model_json_schema(), indent=2)
+        system_with_schema = (
+            f"{system}\n\n"
+            f"Respond ONLY with valid JSON matching this JSON Schema:\n{schema_json}"
+        )
+        response = self._client.chat.completions.create(
+            model=self._model,
+            messages=[
+                {"role": "system", "content": system_with_schema},
+                {"role": "user", "content": user},
+            ],
+            response_format={"type": "json_object"},
+            temperature=0.2,
+        )
+        content = response.choices[0].message.content or "{}"
+        return schema.model_validate_json(content)
+
+
 def get_llm_client(settings: Settings) -> LLMClient:
     if settings.llm_provider == "fake":
         return FakeLLMClient()
-    # TODO(phase-0): wire in the chosen LLM provider here.
+    if settings.llm_provider == "groq":
+        return GroqLLMClient(api_key=settings.llm_api_key, model=settings.llm_model)
     raise NotImplementedError(f"Unknown LLM provider: {settings.llm_provider}")
