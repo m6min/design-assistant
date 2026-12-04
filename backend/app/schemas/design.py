@@ -38,7 +38,7 @@ class GeneratedDesign(BaseModel):
                 "</main>"
             ),
             "css": (
-                "body { font-family: system-ui, background-color: yellow; sans-serif; color: #1f2937; margin: 0; }"
+                "body { font-family: system-ui, sans-serif; color: #1f2937; margin: 0; }"
                 ".feed { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }"
                 ".card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; }"
             ),
