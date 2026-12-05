@@ -1,6 +1,9 @@
 import { editDesign, generateDesign } from "./api.js";
 import { renderPreview, setPreviewWidth } from "./preview.js";
 
+const landing = document.getElementById("landing");
+const workspace = document.getElementById("workspace");
+const backHomeBtn = document.getElementById("back-home");
 const form = document.getElementById("design-form");
 const editFields = document.getElementById("edit-fields");
 const statusEl = document.getElementById("status");
@@ -10,16 +13,34 @@ const sourcesEl = document.getElementById("sources");
 
 let mode = "generate";
 
-document.querySelectorAll(".tab").forEach((tab) => {
-  tab.addEventListener("click", () => {
-    mode = tab.dataset.mode;
-    document.querySelectorAll(".tab").forEach((t) => {
-      const active = t === tab;
-      t.classList.toggle("active", active);
-      t.setAttribute("aria-selected", String(active));
-    });
-    editFields.hidden = mode !== "edit";
+function setMode(nextMode) {
+  mode = nextMode;
+  document.querySelectorAll(".tab").forEach((t) => {
+    const active = t.dataset.mode === mode;
+    t.classList.toggle("active", active);
+    t.setAttribute("aria-selected", String(active));
   });
+  editFields.hidden = mode !== "edit";
+}
+
+function openWorkspace(initialMode) {
+  setMode(initialMode);
+  landing.hidden = true;
+  workspace.hidden = false;
+  form.prompt.focus();
+}
+
+document.querySelectorAll("[data-launch]").forEach((btn) => {
+  btn.addEventListener("click", () => openWorkspace(btn.dataset.launch));
+});
+
+backHomeBtn.addEventListener("click", () => {
+  workspace.hidden = true;
+  landing.hidden = false;
+});
+
+document.querySelectorAll(".tab").forEach((tab) => {
+  tab.addEventListener("click", () => setMode(tab.dataset.mode));
 });
 
 document.querySelectorAll("[data-width]").forEach((btn) => {

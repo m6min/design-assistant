@@ -1,10 +1,301 @@
-body { font-family: system-ui, sans-serif; margin: 0; background: #fafafa; color: #222; }
-.container { max-width: 64rem; margin: 2rem auto; padding: 0 1rem; }
+:root {
+  /* 60-30-10 color palette */
+  --bg: #EDF3E8;       /* 60% background */
+  --ink: #282B28;      /* 30% text, borders, structural elements */
+  --accent: #F3F983;   /* 10% high-attention accent & primary CTA */
+  --ink-muted: rgba(40, 43, 40, 0.72);
+  --border: rgba(40, 43, 40, 0.18);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Poppins", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ---------------- Landing Hero ---------------- */
+
+.landing {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 2.5rem 1.5rem;
+  overflow: hidden;
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(to right, rgba(40, 43, 40, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(40, 43, 40, 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.github-link {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--bg);
+  text-decoration: none;
+  background: var(--ink);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.github-link:hover {
+  background: var(--accent);
+  color: var(--ink);
+  transform: translateY(-1px);
+}
+
+.github-link:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.github-icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex-shrink: 0;
+}
+
+.landing-backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.landing-backdrop svg {
+  position: absolute;
+}
+
+.art-card {
+  top: 3.5rem;
+  left: 3.5rem;
+  width: clamp(11.5rem, 19vw, 16rem);
+  opacity: 0.26;
+}
+
+.art-orb {
+  top: 3rem;
+  right: 5rem;
+  width: clamp(9.5rem, 17vw, 15rem);
+}
+
+.art-grid {
+  bottom: 2.5rem;
+  right: 3rem;
+  width: clamp(13rem, 23vw, 20rem);
+  opacity: 0.26;
+}
+
+.landing-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 56rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hero-title {
+  margin: 0;
+  font-family: "Syne", system-ui, sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: clamp(2rem, 6.2vw, 5.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.hero-subtitle {
+  margin: 1.35rem 0 0;
+  max-width: 52ch;
+  font-family: "Poppins", system-ui, sans-serif;
+  font-weight: 400;
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  line-height: 1.65;
+  text-align: left;
+  color: var(--ink-muted);
+}
+
+.hero-actions {
+  margin-top: 2.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.9rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3.15rem;
+  padding: 0.8rem 1.65rem;
+  font-family: "Poppins", system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 0.65rem;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(40, 43, 40, 0.1);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.btn-arrow {
+  display: inline-block;
+  transition: transform 0.16s ease;
+}
+
+.btn-primary:hover .btn-arrow {
+  transform: translateX(3px);
+}
+
+.btn-secondary {
+  background: rgba(237, 243, 232, 0.9);
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+.btn-secondary:hover {
+  background: var(--ink);
+  color: var(--bg);
+  transform: translateY(-2px);
+}
+
+.btn-secondary:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 640px) {
+  .landing {
+    background-size: 36px 36px;
+  }
+
+  .github-link {
+    top: 1rem;
+    right: 1rem;
+  }
+
+  .art-card {
+    top: 1.25rem;
+    left: -1.5rem;
+    width: 11rem;
+    opacity: 0.22;
+  }
+
+  .art-orb {
+    top: 3.25rem;
+    right: -2.5rem;
+    width: 10rem;
+  }
+
+  .art-grid {
+    bottom: 1rem;
+    right: -1.25rem;
+    width: 13.5rem;
+    opacity: 0.24;
+  }
+
+  .hero-actions {
+    width: 100%;
+    flex-direction: column;
+    margin-top: 2.25rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+/* ---------------- Workspace (to be styled next) ---------------- */
+
+.container {
+  max-width: 64rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.workspace-topbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.workspace-title {
+  margin: 0;
+  font-family: "Syne", system-ui, sans-serif;
+  font-size: 1.5rem;
+}
+
+.btn-back {
+  padding: 0.45rem 0.9rem;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: transparent;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.btn-back:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
 .tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
-.tab { padding: 0.5rem 1rem; border: 1px solid #ccc; background: #fff; cursor: pointer; }
-.tab.active { background: #222; color: #fff; border-color: #222; }
+.tab { padding: 0.5rem 1rem; border: 1px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; }
+.tab.active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 form { display: grid; gap: 0.5rem; }
 textarea { font: inherit; padding: 0.5rem; }
 button[type="submit"] { justify-self: start; padding: 0.5rem 1.25rem; cursor: pointer; }
 .preview-controls { display: flex; gap: 0.5rem; margin: 1rem 0 0.5rem; }
-iframe { width: 100%; height: 30rem; border: 1px solid #ccc; background: #fff; display: block; }
+iframe { width: 100%; height: 30rem; border: 1px solid var(--border); background: #fff; display: block; }
