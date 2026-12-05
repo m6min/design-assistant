@@ -8,6 +8,7 @@ from sqlalchemy import func
 
 from app.core.db import SessionLocal
 from app.models.principle import PrincipleRecord
+from app.retrieval.embeddings import embed_text
 
 IN_FILE = Path(__file__).resolve().parent.parent / "data" / "extracted_principles.json"
 
@@ -23,7 +24,7 @@ def load(principles: list[dict]) -> None:
             h = principle_hash(row["principle_text"])
             existing = db.get(PrincipleRecord, row["id"])
 
-            if existing and existing.hash == h:
+            if existing and existing.hash == h and existing.embedding is not None:
                 skipped += 1
                 continue
 
@@ -47,6 +48,7 @@ def load(principles: list[dict]) -> None:
                 hash=h,
                 review_status=row.get("review_status", "auto"),
                 search_vector=func.to_tsvector("english", searchable),
+                embedding=embed_text(searchable),
             )
             db.merge(record)
             upserted += 1
