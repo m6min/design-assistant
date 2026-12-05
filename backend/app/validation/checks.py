@@ -1,5 +1,6 @@
 """Basic automated output checks (Phase 4). They catch errors, not design quality."""
 import re
+from html.parser import HTMLParser
 
 from app.schemas.design import GeneratedDesign
 
@@ -18,10 +19,33 @@ def check_source_ids(design: GeneratedDesign, retrieved_ids: set[str]) -> list[s
         unknown |= set(decision.source_ids) - retrieved_ids
     return [f"Unknown source ids: {sorted(unknown)}"] if unknown else []
 
+PRESERVED_ATTRS = {"href", "name", "id", "alt"}
+
+
+class _AttrCollector(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.items: set[tuple[str, str]] = set()
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        for key, value in attrs:
+            if value and (key in PRESERVED_ATTRS or key.startswith("aria-")):
+                self.items.add((key, value))
+
+
+def _collect_preserved(html: str) -> set[tuple[str, str]]:
+    parser = _AttrCollector()
+    parser.feed(html)
+    return parser.items
+
 
 def check_preserved_content(original_html: str | None, design: GeneratedDesign) -> list[str]:
-    # TODO(phase-4): compare text, links, form fields, alt, aria-*, name, id.
-    return []
+    if not original_html:
+        return []
+    before = _collect_preserved(original_html)
+    after = _collect_preserved(design.html)
+    missing = sorted(before - after)
+    return [f"Missing preserved attributes: {missing}"] if missing else []
 
 
 def run_checks(
