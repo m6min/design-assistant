@@ -16,7 +16,8 @@ OUT_FILE = Path(__file__).resolve().parent.parent / "data" / "extracted_principl
 EXTRACT_PROMPT = """Extract actionable UI/UX design principles from the given text.
 
 Rules:
-- Only extract generalizable design principles (ignore GOV.UK-specific CSS class names or install steps).
+- Only extract generalizable design principles 
+    (ignore GOV.UK-specific CSS class names or install steps).
 - Do not invent anything that is not in the text.
 - If the text has no design principles, return an empty `principles` list.
 - `principle_type` must be one of: "requirement", "contextual_recommendation", "style_preference".
