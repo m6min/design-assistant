@@ -3,7 +3,7 @@ import json
 from typing import Protocol, TypeVar
 
 from openai import OpenAI
-from pydantic import BaseModel
+from pydantic import BaseModel, ValidationError
 
 from app.core.config import Settings
 
@@ -40,17 +40,32 @@ class GroqLLMClient:
             f"{system}\n\n"
             f"Respond ONLY with valid JSON matching this JSON Schema:\n{schema_json}"
         )
-        response = self._client.chat.completions.create(
-            model=self._model,
-            messages=[
-                {"role": "system", "content": system_with_schema},
-                {"role": "user", "content": user},
-            ],
-            response_format={"type": "json_object"},
-            temperature=0.2,
-        )
-        content = response.choices[0].message.content or "{}"
-        return schema.model_validate_json(content)
+        messages: list[dict[str, str]] = [
+            {"role": "system", "content": system_with_schema},
+            {"role": "user", "content": user},
+        ]
+
+        for attempt in range(2):
+            response = self._client.chat.completions.create(
+                model=self._model,
+                messages=messages,  # type: ignore[arg-type]
+                response_format={"type": "json_object"},
+                temperature=0.2,
+            )
+            content = response.choices[0].message.content or "{}"
+            try:
+                return schema.model_validate_json(content)
+            except ValidationError as err:
+                if attempt == 1:
+                    raise
+                messages.extend([{"role": "assistant",
+                                "content": content},
+                                {
+                            "role":"user",
+                            "content":f"Validation error {err}\nFix and return ONLY valid JSON."
+                                }])
+
+        raise RuntimeError("Unreachable")
 
 
 def get_llm_client(settings: Settings) -> LLMClient:
