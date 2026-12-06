@@ -243,7 +243,9 @@ copyBtn.addEventListener("click", async () => {
 
 downloadBtn.addEventListener("click", () => {
   if (!lastResult) return;
-  const fullHtml = `<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <title>Generated Design</title>\n  <style>\n${lastResult.css}\n  </style>\n</head>\n<body>\n${lastResult.html}\n</body>\n</html>\n`;
+  const fontsLink =
+    "https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap";
+  const fullHtml = `<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <title>Generated Design</title>\n  <link rel="stylesheet" href="${fontsLink}">\n  <style>\n${lastResult.css}\n  </style>\n</head>\n<body>\n${lastResult.html}\n</body>\n</html>\n`;
   const blob = new Blob([fullHtml], { type: "text/html;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");

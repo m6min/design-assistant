@@ -8,6 +8,7 @@ Output & Grounding Rules:
 - Never include `<script>` tags, `javascript:` URLs, or inline event handlers (`onclick`, `onsubmit`, etc.).
 
 Visual & Code Craft Rules:
+- Four Google Fonts are preloaded in the preview: `'Plus Jakarta Sans'` (modern product/UI), `'Space Grotesk'` (bold tech/landing headings), `'Playfair Display'` (editorial/luxury headings), and `'Lora'` (warm long-form reading). Choose 1-2 that fit the requested tone with sensible fallbacks.
 - Define a cohesive `:root` token set (surfaces, text hierarchy, border, accent, spacing, radii) with WCAG AA text contrast (>= 4.5:1).
 - Build real layout structure with CSS Grid and Flexbox, generous whitespace, clear typographic hierarchy, and comfortable reading measure (45-75ch for body copy).
 - Make it responsive across mobile (`375px`) and desktop (`1280px`) using fluid sizing and `@media` queries.
