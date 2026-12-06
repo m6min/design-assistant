@@ -276,13 +276,6 @@ body {
   border-color: var(--ink);
 }
 
-.topbar-brand {
-  font-family: "Syne", system-ui, sans-serif;
-  font-weight: 800;
-  font-size: 1.15rem;
-  letter-spacing: -0.03em;
-}
-
 .tabs {
   display: inline-flex;
   padding: 0.2rem;
@@ -528,16 +521,29 @@ textarea:focus {
 }
 
 .icon-btn {
-  padding: 0.38rem 0.75rem;
-  font: inherit;
-  font-size: 0.8rem;
-  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
   color: var(--ink);
   background: var(--bg);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   cursor: pointer;
   transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.icon-btn svg {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+.icon-btn.is-copied {
+  background: var(--accent);
+  border-color: var(--ink);
 }
 
 .icon-btn:hover:not(:disabled) {
@@ -775,10 +781,6 @@ iframe {
   .topbar {
     flex-wrap: wrap;
     padding: 0.75rem 1rem;
-  }
-
-  .topbar-brand {
-    display: none;
   }
 
   .workspace-grid {

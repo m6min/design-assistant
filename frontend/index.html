@@ -82,7 +82,6 @@
         <button type="button" id="back-home" class="btn-back" aria-label="Back to home">
           &larr; Home
         </button>
-        <span class="topbar-brand">Design Assistant</span>
       </div>
 
       <div class="topbar-right">
@@ -171,9 +170,28 @@
                 <button type="button" class="seg-btn" data-width="375px">Mobile</button>
                 <button type="button" class="seg-btn active" data-width="100%">Desktop</button>
               </div>
-              <button type="button" id="copy-btn" class="icon-btn" disabled>Copy</button>
-              <button type="button" id="download-btn" class="icon-btn" disabled>Download</button>
-              <button type="button" id="edit-result-btn" class="icon-btn" disabled>Edit</button>
+              <button type="button" id="copy-btn" class="icon-btn" aria-label="Copy code" title="Copy code" disabled>
+                <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </button>
+              <button type="button" id="download-btn" class="icon-btn" aria-label="Download HTML" title="Download HTML" disabled>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+              </button>
+              <button type="button" id="edit-result-btn" class="icon-btn" aria-label="Edit this result" title="Edit this result" disabled>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4 12.5-12.5z"></path>
+                </svg>
+              </button>
             </div>
           </div>
 

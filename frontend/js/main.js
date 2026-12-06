@@ -227,10 +227,17 @@ copyBtn.addEventListener("click", async () => {
         ? lastResult.html
         : `<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<style>\n${lastResult.css}\n</style>\n</head>\n<body>\n${lastResult.html}\n</body>\n</html>`;
   await navigator.clipboard.writeText(text);
-  const original = copyBtn.textContent;
-  copyBtn.textContent = "Copied!";
+  const copyIcon = copyBtn.querySelector(".icon-copy");
+  const checkIcon = copyBtn.querySelector(".icon-check");
+  copyIcon.hidden = true;
+  checkIcon.hidden = false;
+  copyBtn.classList.add("is-copied");
+  copyBtn.setAttribute("aria-label", "Copied");
   setTimeout(() => {
-    copyBtn.textContent = original;
+    copyIcon.hidden = false;
+    checkIcon.hidden = true;
+    copyBtn.classList.remove("is-copied");
+    copyBtn.setAttribute("aria-label", "Copy code");
   }, 1400);
 });
 

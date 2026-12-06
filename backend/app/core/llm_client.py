@@ -51,6 +51,7 @@ class GroqLLMClient:
                 messages=messages,  # type: ignore[arg-type]
                 response_format={"type": "json_object"},
                 temperature=0.2,
+                max_tokens=8192,
             )
             content = response.choices[0].message.content or "{}"
             try:
