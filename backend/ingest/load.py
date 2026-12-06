@@ -11,6 +11,7 @@ from app.models.principle import PrincipleRecord
 from app.retrieval.embeddings import embed_text
 
 IN_FILE = Path(__file__).resolve().parent.parent / "data" / "extracted_principles.json"
+EDITORIAL_IN_FILE = Path(__file__).resolve().parent.parent / "data" / "editorial_principles.json"
 
 def principle_hash(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
@@ -59,5 +60,8 @@ def load(principles: list[dict]) -> None:
 
 
 if __name__ == "__main__":
-    rows = json.loads(IN_FILE.read_text(encoding="utf-8"))
+    rows: list[dict] = []
+    for path in (IN_FILE, EDITORIAL_IN_FILE):
+        if path.exists():
+            rows.extend(json.loads(path.read_text(encoding="utf-8")))
     load(rows)

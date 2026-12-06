@@ -12,9 +12,27 @@ sources:
       - https://design-system.service.gov.uk/styles/layout/
       - https://design-system.service.gov.uk/styles/colour/
       - https://design-system.service.gov.uk/styles/spacing/
-  - id: wcag-22
+  - id: uswds
+    family: uswds
+    url: https://designsystem.digital.gov/
+    license: "Public Domain"
+    checked_at: "2026-12-06"
+    pages:
+      - https://designsystem.digital.gov/components/card/
+      - https://designsystem.digital.gov/components/button/
+      - https://designsystem.digital.gov/components/form/
+  - id: w3c-wai
     family: wcag
-    url: https://www.w3.org/TR/WCAG22/
+    url: https://www.w3.org/WAI/tutorials/
     license: "W3C Document License"
-    checked_at: null
-    pages: []
+    checked_at: "2026-12-06"
+    pages:
+      - https://www.w3.org/WAI/tutorials/page-structure/regions/
+      - https://www.w3.org/WAI/tutorials/forms/labels/
+  - id: mdn-a11y
+    family: mdn
+    url: https://developer.mozilla.org/
+    license: "CC-BY-SA 2.5+"
+    checked_at: "2026-12-06"
+    pages:
+      - https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast

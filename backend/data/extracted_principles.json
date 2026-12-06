@@ -467,5 +467,2968 @@
     "source_family": "govuk",
     "checked_at": "2026-12-04",
     "review_status": "approved"
+  },
+  {
+    "id": "govuk-029",
+    "source_title": "govuk-design-system - Limiting width of content",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Limiting width of content",
+    "principle_text": "Limit the maximum width of page content to improve readability, using a container that does not add vertical margin or padding.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "layout",
+      "readability",
+      "width"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-030",
+    "source_title": "govuk-design-system - Limiting width of content",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Limiting width of content",
+    "principle_text": "When the design includes navigation elements such as breadcrumbs, back links, or phase banners, place them directly beneath the header inside the width‑limiting container.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "navigation",
+      "placement",
+      "header"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-031",
+    "source_title": "govuk-design-system - Add vertical space",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Add vertical space",
+    "principle_text": "Add a wrapper class to the <main> element inside the width container to provide responsive top and bottom padding for the main content.",
+    "principle_type": "requirement",
+    "applies_when": "When structuring a page within a width container",
+    "exceptions": "",
+    "tags": [
+      "layout",
+      "spacing",
+      "responsive"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-032",
+    "source_title": "govuk-design-system - Add vertical space",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Add vertical space",
+    "principle_text": "If Breadcrumbs or Back link components are not used, apply a vertical‑spacing class (e.g., auto‑spacing or large) to the <main> element to ensure adequate padding above the content.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When Breadcrumbs or Back link components are omitted from the design",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "fallback",
+      "accessibility"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-033",
+    "source_title": "govuk-design-system - Using the grid system",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Using the grid system",
+    "principle_text": "Use the grid system to lay out the content on your service’s pages.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "grid",
+      "layout"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-034",
+    "source_title": "govuk-design-system - Using the grid system",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Using the grid system",
+    "principle_text": "Adopt a two-thirds and one-third column layout for most pages, using the grid system.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "layout",
+      "two-thirds",
+      "one-third"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-035",
+    "source_title": "govuk-design-system - Using the grid system",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Using the grid system",
+    "principle_text": "Place the main content in a two-thirds column, even when no secondary one-third column is present.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "content hierarchy",
+      "grid",
+      "layout"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-036",
+    "source_title": "govuk-design-system - Understanding the grid system",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Understanding the grid system",
+    "principle_text": "Structure page layout using a grid system composed of rows that contain columns.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when designing responsive or multi‑column layouts",
+    "exceptions": "",
+    "tags": [
+      "grid",
+      "layout",
+      "responsive"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-037",
+    "source_title": "govuk-design-system - Desktop specific grid classes",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Desktop specific grid classes",
+    "principle_text": "Use desktop‑specific grid classes (e.g., govuk‑grid‑column‑two‑thirds‑from‑desktop) to set column widths at the desktop breakpoint.",
+    "principle_type": "requirement",
+    "applies_when": "Designing layouts for desktop screen sizes.",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "grid",
+      "breakpoint",
+      "desktop"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-038",
+    "source_title": "govuk-design-system - Desktop specific grid classes",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Desktop specific grid classes",
+    "principle_text": "Combine standard grid classes with desktop‑specific grid classes to define column widths for multiple breakpoints (e.g., one‑half at tablet and two‑thirds at desktop).",
+    "principle_type": "requirement",
+    "applies_when": "When a layout needs different column widths at tablet and desktop breakpoints.",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "grid",
+      "breakpoint",
+      "tablet",
+      "desktop"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-039",
+    "source_title": "govuk-design-system - Width override classes",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Width override classes",
+    "principle_text": "Use width override classes to constrain the width of an element when you need a width independent of the grid system.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When an element’s width must be set outside the standard grid columns",
+    "exceptions": "",
+    "tags": [
+      "width",
+      "grid",
+      "responsive",
+      "css"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-041",
+    "source_title": "govuk-design-system - Override how elements display",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Override how elements display",
+    "principle_text": "Provide utility classes to override element display (block, inline, inline-block, hide)",
+    "principle_type": "requirement",
+    "applies_when": "When developers need to change how elements are displayed",
+    "exceptions": "",
+    "tags": [
+      "display",
+      "utility",
+      "CSS"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-042",
+    "source_title": "govuk-design-system - Override how elements display",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Override how elements display",
+    "principle_text": "Provide a utility class to hide elements from the printed version of the page",
+    "principle_type": "requirement",
+    "applies_when": "When an element should not appear in print",
+    "exceptions": "",
+    "tags": [
+      "print",
+      "visibility",
+      "utility"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-043",
+    "source_title": "govuk-design-system - Hide elements and keep them accessible to screen readers",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Hide elements and keep them accessible to screen readers",
+    "principle_text": "Hide elements visually while keeping their contents available to screen readers to provide information to screen reader users that sighted users do not need.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When content is required for screen reader users but not necessary for sighted users.",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "visual-hidden",
+      "screen-readers"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-044",
+    "source_title": "govuk-design-system - Hide elements and keep them accessible to screen readers",
+    "url": "https://design-system.service.gov.uk/styles/layout/",
+    "section": "Hide elements and keep them accessible to screen readers",
+    "principle_text": "Make focusable hidden elements become visible when they receive keyboard focus.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When a hidden element is focusable (e.g., a link) and should be discoverable via keyboard navigation.",
+    "exceptions": "",
+    "tags": [
+      "focus",
+      "accessibility",
+      "keyboard",
+      "visual-hidden"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-045",
+    "source_title": "govuk-design-system - Colour contrast",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "Colour contrast",
+    "principle_text": "Ensure the contrast ratio of text and interactive elements meets WCAG 2.2 success criterion 1.4.3 (minimum) level AA.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "contrast",
+      "WCAG"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-046",
+    "source_title": "govuk-design-system - Functional colours",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "Functional colours",
+    "principle_text": "Apply functional colours to essential page elements to make interactions predictable and consistent for users.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "colours",
+      "consistency",
+      "predictability"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-048",
+    "source_title": "govuk-design-system - Assign colours using govuk-functional-colour",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "Assign colours using govuk-functional-colour",
+    "principle_text": "Never copy or hard‑code hexadecimal colour values; always reference the appropriate colour function or variable.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "colour",
+      "maintainability"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-050",
+    "source_title": "govuk-design-system - Assign colours using govuk-functional-colour",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "Assign colours using govuk-functional-colour",
+    "principle_text": "Only use a colour variable in the context it was designed for; for other cases, reference the generic GOV.UK web palette directly.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "context",
+      "colour"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-052",
+    "source_title": "govuk-design-system - GOV.UK web palette",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "GOV.UK web palette",
+    "principle_text": "Use the GOV.UK web palette colours for supporting elements such as illustrations or custom components, in line with the GOV.UK brand guidelines.",
+    "principle_type": "requirement",
+    "applies_when": "When designing supporting visual elements in a service",
+    "exceptions": "",
+    "tags": [
+      "color",
+      "branding",
+      "illustrations",
+      "components"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-053",
+    "source_title": "govuk-design-system - GOV.UK web palette",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "GOV.UK web palette",
+    "principle_text": "Organise colour groups to include a primary variant, lighter tints, and darker shades.",
+    "principle_type": "requirement",
+    "applies_when": "When defining a colour system or palette",
+    "exceptions": "",
+    "tags": [
+      "color",
+      "palette",
+      "tints",
+      "shades"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-054",
+    "source_title": "govuk-design-system - Add colours using govuk-colour",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "Add colours using govuk-colour",
+    "principle_text": "Use the primary variant of a colour as the default when selecting colours for UI elements.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "colour",
+      "primary",
+      "default"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-055",
+    "source_title": "govuk-design-system - Add colours using govuk-colour",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "Add colours using govuk-colour",
+    "principle_text": "Use the $variant option to access tints and shades of colour groups for visual differentiation.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "colour",
+      "tint",
+      "shade",
+      "variant"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-056",
+    "source_title": "govuk-design-system - Add colours using govuk-colour",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "Add colours using govuk-colour",
+    "principle_text": "Apply tints at 25%, 50%, 80% and 95% for lighter variations, and shades at 25% and 50% for darker variations.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "tint",
+      "shade",
+      "percentage",
+      "colour"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-057",
+    "source_title": "govuk-design-system - Add colours using govuk-colour",
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "section": "Add colours using govuk-colour",
+    "principle_text": "When using black, apply its tints to represent greys; white has no variants and should be used directly.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "black",
+      "white",
+      "tint",
+      "colour"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-058",
+    "source_title": "govuk-design-system - Introduction",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Introduction",
+    "principle_text": "Provide both responsive and static spacing scales in a design system to support adaptable layouts and consistent fixed spacing.",
+    "principle_type": "requirement",
+    "applies_when": "When defining spacing guidelines for UI components",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "responsive",
+      "static",
+      "design system"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-059",
+    "source_title": "govuk-design-system - Responsive spacing",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Responsive spacing",
+    "principle_text": "Use a responsive spacing scale that adapts to different screen sizes.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "spacing"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-060",
+    "source_title": "govuk-design-system - Responsive spacing",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Responsive spacing",
+    "principle_text": "Apply larger spacing values on screens wider than the tablet breakpoint (640px).",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "screen width > 640px",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "spacing",
+      "breakpoint"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-061",
+    "source_title": "govuk-design-system - Responsive spacing",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Responsive spacing",
+    "principle_text": "Keep the smallest spacing units (0-3) consistent across all screen sizes.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "consistency"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-062",
+    "source_title": "govuk-design-system - Static spacing",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Static spacing",
+    "principle_text": "Use a static spacing scale that remains consistent across all screen sizes, matching the spacing values used for large screens in the responsive spacing scale.",
+    "principle_type": "requirement",
+    "applies_when": "defining a static spacing system",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "responsive design",
+      "consistency"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-064",
+    "source_title": "govuk-design-system - Applying spacing in your own CSS",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Applying spacing in your own CSS",
+    "principle_text": "Use spacing helpers to reference the spacing scale in CSS.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When you need to reference the spacing scale in your CSS.",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "css",
+      "helpers"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-066",
+    "source_title": "govuk-design-system - Using the responsive spacing helper",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Using the responsive spacing helper",
+    "principle_text": "Provide the ability to apply spacing in a single direction (top, right, bottom, left) using arguments to the spacing helpers.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When only one side of an element needs spacing adjustment.",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "directional",
+      "mixins"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-068",
+    "source_title": "govuk-design-system - Using the static spacing helper",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Using the static spacing helper",
+    "principle_text": "Apply spacing units (e.g., unit 6 for 30 px) to set padding or margin values uniformly on all screens.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "responsive"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-069",
+    "source_title": "govuk-design-system - Using the static spacing helper",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Using the static spacing helper",
+    "principle_text": "Use negative spacing units (e.g., -3 for -15 px) when a negative margin is required.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "negative_spacing",
+      "margin"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-070",
+    "source_title": "govuk-design-system - Overriding spacing",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Overriding spacing",
+    "principle_text": "Use spacing override classes to make minor adjustments to element spacing when needed.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When minor spacing adjustments are required",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "override",
+      "adjustment"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-072",
+    "source_title": "govuk-design-system - Responsive spacing override classes",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Responsive spacing override classes",
+    "principle_text": "Include direction modifiers (left, right, top, bottom) before the spacing unit to apply spacing in a single direction.",
+    "principle_type": "style_preference",
+    "applies_when": "When only one side of an element needs spacing",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "direction",
+      "utility-classes"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-073",
+    "source_title": "govuk-design-system - Responsive spacing override classes",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Responsive spacing override classes",
+    "principle_text": "Use responsive spacing units that automatically adjust across screen sizes (e.g., 40px on small screens, 60px on large screens).",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "Designing layouts that must work on multiple device sizes",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "spacing",
+      "layout"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-075",
+    "source_title": "govuk-design-system - Static spacing override classes",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Static spacing override classes",
+    "principle_text": "Use static spacing override classes to apply consistent spacing across all screen sizes.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "static",
+      "responsive",
+      "CSS"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "govuk-076",
+    "source_title": "govuk-design-system - Static spacing override classes",
+    "url": "https://design-system.service.gov.uk/styles/spacing/",
+    "section": "Static spacing override classes",
+    "principle_text": "Apply static spacing override classes using the same naming conventions as responsive spacing override classes.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "naming",
+      "CSS"
+    ],
+    "source_family": "govuk",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-001",
+    "source_title": "uswds - Introduction",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Introduction",
+    "principle_text": "Cards should contain content and actions about a single subject.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "cards",
+      "content organization"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-002",
+    "source_title": "uswds - Introduction",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Introduction",
+    "principle_text": "UI components must meet WCAG 2.1 AA accessibility standards.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "WCAG"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-003",
+    "source_title": "uswds - About the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "About the card component",
+    "principle_text": "Use cards to present a concise summary of a larger idea and serve as an entry point to more detailed information.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "card",
+      "information hierarchy"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-004",
+    "source_title": "uswds - About the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "About the card component",
+    "principle_text": "Design cards to accommodate a variety of content types, such as text, images, multimedia, buttons, and links.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "card",
+      "content flexibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-005",
+    "source_title": "uswds - About the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "About the card component",
+    "principle_text": "Present cards as members of a collection rather than isolated elements, ensuring they are visually grouped.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "card",
+      "collection",
+      "grouping"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-006",
+    "source_title": "uswds - About the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "About the card component",
+    "principle_text": "Distinguish cards from the broader page context using visual cues like borders or shadows.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "card",
+      "visual distinction",
+      "border",
+      "shadow"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-007",
+    "source_title": "uswds - About the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "About the card component",
+    "principle_text": "Ensure cards are modular so their order can be rearranged without affecting the meaning of individual cards.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "card",
+      "modularity",
+      "order independence"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-008",
+    "source_title": "uswds - When to use the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "When to use the card component",
+    "principle_text": "Use card components to present collections of related content, such as articles or website sections.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when displaying groups of related items",
+    "exceptions": "",
+    "tags": [
+      "cards",
+      "layout",
+      "content grouping"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-009",
+    "source_title": "uswds - When to consider something else",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "When to consider something else",
+    "principle_text": "Do not use a card as a substitute for a table row when presenting tabular data.",
+    "principle_type": "requirement",
+    "applies_when": "When displaying tabular data",
+    "exceptions": "",
+    "tags": [
+      "cards",
+      "tables",
+      "data presentation"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-010",
+    "source_title": "uswds - When to consider something else",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "When to consider something else",
+    "principle_text": "Use a button for simple calls to action instead of a card.",
+    "principle_type": "requirement",
+    "applies_when": "For simple calls to action",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "calls to action",
+      "cards"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-011",
+    "source_title": "uswds - When to consider something else",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "When to consider something else",
+    "principle_text": "Consider using an aside or another standalone element for standalone content.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When content is standalone",
+    "exceptions": "",
+    "tags": [
+      "aside",
+      "standalone",
+      "layout"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-012",
+    "source_title": "uswds - When to consider something else",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "When to consider something else",
+    "principle_text": "Cards should be self-contained and modular.",
+    "principle_type": "requirement",
+    "applies_when": "When using cards",
+    "exceptions": "",
+    "tags": [
+      "cards",
+      "modularity"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-013",
+    "source_title": "uswds - When to consider something else",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "When to consider something else",
+    "principle_text": "If the content is sequential and continuous, use a list or simple body text with headings instead of a series of cards.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When the reader is meant to read from card to card (sequential continuous text)",
+    "exceptions": "",
+    "tags": [
+      "cards",
+      "lists",
+      "text hierarchy"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-014",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Usability guidance",
+    "principle_text": "Cards should be actionable and link to the detailed information they summarize.",
+    "principle_type": "requirement",
+    "applies_when": "when using the card component to present summary content",
+    "exceptions": "",
+    "tags": [
+      "cards",
+      "navigation",
+      "usability"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-015",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Usability guidance",
+    "principle_text": "Do not use the card component solely for decorative purposes; use it only for actual card content.",
+    "principle_type": "requirement",
+    "applies_when": "when choosing a component to wrap bordered content",
+    "exceptions": "",
+    "tags": [
+      "cards",
+      "semantic",
+      "design"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-016",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Usability guidance",
+    "principle_text": "Avoid redundant content across cards; each card should contain non‑repeating images or information to stay distinguishable.",
+    "principle_type": "requirement",
+    "applies_when": "when designing a collection of cards",
+    "exceptions": "",
+    "tags": [
+      "cards",
+      "content",
+      "distinction"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-017",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Usability guidance",
+    "principle_text": "Use images that are properly sized and scale well on any device, as cards often change size responsively.",
+    "principle_type": "requirement",
+    "applies_when": "when adding images to cards",
+    "exceptions": "",
+    "tags": [
+      "images",
+      "responsive",
+      "cards"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-018",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Usability guidance",
+    "principle_text": "Apply simple styling to cards and avoid distracting skeuomorphic details such as folds, bent edges, or paper textures.",
+    "principle_type": "requirement",
+    "applies_when": "when styling the card component",
+    "exceptions": "",
+    "tags": [
+      "cards",
+      "styling",
+      "skeuomorphism"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-019",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Accessibility guidance",
+    "principle_text": "Test the card component in your own project to verify its accessibility implementation.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "testing"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-020",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Accessibility guidance",
+    "principle_text": "Use an unordered list (<ul>) for a card group and a list item (<li>) for each card so screen readers can enumerate the items and provide shortcuts.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "semantic HTML",
+      "list structure"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-021",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Accessibility guidance",
+    "principle_text": "Apply the appropriate heading level for each page and adjust heading levels based on page content to maintain a logical outline order for card headings.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "heading hierarchy",
+      "semantic HTML"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-022",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Accessibility guidance",
+    "principle_text": "Use CSS to order the media element so that it follows the header element in the visual layout, and do not reorder the markup to reverse their order.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "semantic HTML",
+      "media ordering"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-023",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Use responsive grid utilities to set card column widths at different breakpoints (e.g., four‑column layout on tablets).",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When cards need to adapt to various screen sizes.",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "grid",
+      "layout"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-024",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Apply flex positioning utilities to card groups; default alignment is stretch, but use flex‑align‑start to align cards to the top of the row.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When vertical alignment of cards within a row matters.",
+    "exceptions": "",
+    "tags": [
+      "flexbox",
+      "alignment",
+      "spacing"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-026",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Style the card container with utility classes to modify border, background color, or add drop shadows as needed.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "styling",
+      "utilities",
+      "visual"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-027",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Adjust stroke color, border radius, and stroke thickness of cards to create visual hierarchy and emphasis.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "border",
+      "visual‑hierarchy",
+      "design"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-028",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Set appropriate gaps between cards in a group to maintain clear separation and readability.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "gap",
+      "layout"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-029",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Use the flag variant to display cards in a horizontal orientation once the viewport reaches a defined minimum width.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When a horizontal (flag) layout improves readability on larger screens.",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "flag‑variant",
+      "layout"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-030",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Apply the header‑first modifier to place the header element before the media element when logical content flow requires it.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "ordering",
+      "content‑flow",
+      "modifier"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-031",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Combine the media‑right modifier with the flag variant to position media on the right side of the card.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "layout",
+      "media‑position",
+      "modifier"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-032",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Use the media‑inset utility to indent media elements so they do not extend to the card edge.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "padding",
+      "inset",
+      "media"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-033",
+    "source_title": "uswds - Using the card component",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Using the card component",
+    "principle_text": "Apply exdent utilities to body, footer, header, or media elements to extend them beyond the card border for light‑bordered card designs.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "exdent",
+      "border",
+      "visual‑style"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-034",
+    "source_title": "uswds - Accessibility test status",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Accessibility test status",
+    "principle_text": "Design should be based on WCAG 2.1 AA success criteria.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "WCAG",
+      "AA"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-035",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Latest updates",
+    "principle_text": "Add a WCAG compliance tag and an accessibility test status section to components",
+    "principle_type": "requirement",
+    "applies_when": "When documenting or publishing UI components",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "documentation"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-036",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Latest updates",
+    "principle_text": "Replace native button elements with links styled as buttons for better accessibility",
+    "principle_type": "requirement",
+    "applies_when": "When a button’s visual style is needed but the element does not submit a form",
+    "exceptions": "If the element performs a form submission or native button behavior is required",
+    "tags": [
+      "accessibility",
+      "buttons",
+      "semantic HTML"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-037",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Latest updates",
+    "principle_text": "Add type=\"button\" to all non‑form buttons to prevent unintended form submissions",
+    "principle_type": "requirement",
+    "applies_when": "When using <button> elements outside of a form",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "HTML",
+      "behavior"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-038",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Latest updates",
+    "principle_text": "Use layout‑grid utility classes as clarified in the guidance for consistent responsive layouts",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When building grid‑based page structures",
+    "exceptions": "",
+    "tags": [
+      "layout",
+      "grid",
+      "responsive"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-039",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Latest updates",
+    "principle_text": "Apply aspect‑ratio utility classes to maintain consistent media proportions",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When embedding images, videos, or iframes that require a fixed aspect ratio",
+    "exceptions": "",
+    "tags": [
+      "media",
+      "aspect‑ratio",
+      "utilities"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-040",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Latest updates",
+    "principle_text": "Ensure components respect theme token settings such as $theme-card-font-family, $theme-card-padding-y, and $theme-card-border-width",
+    "principle_type": "requirement",
+    "applies_when": "When customizing or theming UI components",
+    "exceptions": "",
+    "tags": [
+      "theming",
+      "sass",
+      "design tokens"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-042",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/card/",
+    "section": "Latest updates",
+    "principle_text": "Update grid breakpoints in component templates when the design system’s breakpoint definitions change",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When the design system releases new breakpoint values",
+    "exceptions": "",
+    "tags": [
+      "grid",
+      "breakpoints",
+      "maintenance"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-043",
+    "source_title": "uswds - Introduction",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Introduction",
+    "principle_text": "Use a large selectable surface for buttons that draw attention to important actions.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "size",
+      "attention",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-044",
+    "source_title": "uswds - Introduction",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Introduction",
+    "principle_text": "Ensure interactive elements meet WCAG 2.1 AA accessibility standards.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "WCAG",
+      "AA"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-045",
+    "source_title": "uswds - When to use the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "When to use the button component",
+    "principle_text": "Use buttons for the most important actions you want users to take on your site (e.g., Download, Sign up, Log out)",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "important actions",
+      "call to action"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-046",
+    "source_title": "uswds - When to consider something else",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "When to consider something else",
+    "principle_text": "Use regular links for navigation between a site’s pages.",
+    "principle_type": "requirement",
+    "applies_when": "when linking between a site’s pages",
+    "exceptions": "",
+    "tags": [
+      "navigation",
+      "links"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-047",
+    "source_title": "uswds - When to consider something else",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "When to consider something else",
+    "principle_text": "Style less popular or less important actions as links.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "if the action is less popular or less important",
+    "exceptions": "",
+    "tags": [
+      "visual styling",
+      "actions",
+      "links"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-048",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Usability guidance",
+    "principle_text": "Use standard buttons for actions that go a next step.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "navigation"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-049",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Usability guidance",
+    "principle_text": "Use outline buttons for actions that happen on the current page.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "navigation"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-050",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Usability guidance",
+    "principle_text": "Give an important action a distinctive style to differentiate it from other buttons, e.g., using a larger variant or a visually distinct color.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when highlighting the primary or most important action on a page",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "visual hierarchy"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-051",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Usability guidance",
+    "principle_text": "Ensure buttons appear selectable by using color variations for static, hover, and active states.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "interaction feedback"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-052",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Usability guidance",
+    "principle_text": "Avoid using too many buttons on a page.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "layout"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-053",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Usability guidance",
+    "principle_text": "Use sentence-case capitalization for button labels.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "typography"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-054",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Usability guidance",
+    "principle_text": "Keep button text short, using concise action words that clearly explain the result.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "copywriting"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-055",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Usability guidance",
+    "principle_text": "Lead with a verb in button text, placing the verb as the first word.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "copywriting"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-056",
+    "source_title": "uswds - Usability guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Usability guidance",
+    "principle_text": "Consider adding an icon to buttons to signal specific actions.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when the action can be reinforced with a recognizable symbol",
+    "exceptions": "",
+    "tags": [
+      "buttons",
+      "iconography"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-057",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Accessibility guidance",
+    "principle_text": "Buttons must display a visible focus state when users tab to them.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "focus"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-058",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Accessibility guidance",
+    "principle_text": "Use standard semantic markup for buttons; avoid using <div> or <img> elements to create button functionality.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "semantic HTML",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-059",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Accessibility guidance",
+    "principle_text": "When styling links to appear as buttons, ensure they retain native link behavior (Enter activates) and consider accessibility differences.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "keyboard",
+      "accessibility",
+      "links"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-060",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Accessibility guidance",
+    "principle_text": "Provide clear explanations for unavailable actions, indicating why they are disabled and how to enable them.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "disabled",
+      "feedback"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-061",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Accessibility guidance",
+    "principle_text": "When using aria-disabled=\"true\" on a button, ensure the element remains in the tab order but prevent activation via mouse, keyboard, and other input methods.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "aria-disabled",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-062",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Accessibility guidance",
+    "principle_text": "Test button implementations for accessibility in your own project.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "testing",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-063",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Always set the type attribute on button elements to define their purpose and behavior.",
+    "principle_type": "requirement",
+    "applies_when": "when creating a <button> element",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "accessibility",
+      "HTML"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-064",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Use the disabled attribute (or aria-disabled) to apply disabled button styles.",
+    "principle_type": "requirement",
+    "applies_when": "when a button should be non-interactive",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "accessibility",
+      "disabled"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-065",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Disabled visual styles do not replace disabled behavior; add application logic to prevent the action.",
+    "principle_type": "requirement",
+    "applies_when": "when using aria-disabled or visual disabled styles",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "accessibility",
+      "behavior"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-066",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "The native disabled attribute prevents activation of a <button> element.",
+    "principle_type": "requirement",
+    "applies_when": "when using <button>",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-067",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "aria-disabled=\"true\" communicates the disabled state and applies styles but does not prevent activation; implement logic to block the action.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when using aria-disabled on interactive elements",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "aria"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-068",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "The disabled attribute does not disable an <a> element; use appropriate JavaScript or ARIA to convey disabled state.",
+    "principle_type": "requirement",
+    "applies_when": "when styling links as buttons",
+    "exceptions": "",
+    "tags": [
+      "link",
+      "button",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-069",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "To apply button styling to a link, add the button class to the <a> element.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when a link should look like a button",
+    "exceptions": "",
+    "tags": [
+      "link",
+      "button",
+      "styling"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-070",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Use rounded corners for buttons via appropriate border radius.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "style"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-071",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Choose a consistent font family for button text.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "typography"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-072",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Maintain a consistent gap between button text and any accompanying icon.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "spacing",
+      "icon"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-073",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Define a specific width for small buttons to ensure visual consistency.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "size"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-074",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Set stroke width for outline button variants to achieve the intended visual weight.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "outline",
+      "style"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-075",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Provide a secondary color variant for secondary buttons.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "color",
+      "variant"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-076",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Provide an accent-cool color variant for accent-cool buttons.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "color",
+      "variant"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-077",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Provide an accent-warm color variant for accent-warm buttons.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "color",
+      "variant"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-078",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Provide a base color variant for base buttons.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "color",
+      "variant"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-079",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Use an outline variant for transparent buttons with a colored stroke.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "outline"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-080",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Use an inverse variant for light-colored buttons on dark backgrounds.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "contrast"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-081",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Offer a larger button variant for emphasis or primary actions.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "size"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-082",
+    "source_title": "uswds - Using the button component",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Using the button component",
+    "principle_text": "Provide an unstyled button variant that appears as a link.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "button",
+      "link",
+      "style"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-083",
+    "source_title": "uswds - Accessibility test status",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Accessibility test status",
+    "principle_text": "Conduct accessibility testing using WCAG 2.1 AA success criteria.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "testing",
+      "WCAG"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-084",
+    "source_title": "uswds - Accessibility test status",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Accessibility test status",
+    "principle_text": "Record and communicate test results, categorizing outcomes as Passed, Passed with exceptions, Conditional, or Failed.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "reporting",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-085",
+    "source_title": "uswds - Accessibility test status",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Accessibility test status",
+    "principle_text": "Provide a link to detailed test documentation so users can learn more about the accessibility tests.",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "documentation",
+      "navigation"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-086",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Set unstyled buttons to width:auto on narrow screens to align with link styles.",
+    "principle_type": "style_preference",
+    "applies_when": "on narrow screen widths",
+    "exceptions": "",
+    "tags": [
+      "responsive",
+      "styling"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-087",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Provide a configurable gap between button text and icon via a theme setting.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "spacing",
+      "icon",
+      "customization"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-088",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Vertically align icons within buttons for visual consistency.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "icon",
+      "alignment",
+      "styling"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-089",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Include WCAG compliance tags and accessibility test status in component documentation.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "documentation"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-090",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Set type='button' on all non-form buttons to prevent unintended form submissions.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "behavior",
+      "HTML",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-091",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Use the native disabled attribute (or aria-disabled) for disabled buttons and style them consistently.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "disabled",
+      "accessibility",
+      "styling"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-092",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Ensure disabled button styling meets color contrast standards.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "contrast",
+      "accessibility",
+      "disabled"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-093",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Provide consistent button styling in forced colors mode, including borders for legibility.",
+    "principle_type": "requirement",
+    "applies_when": "in forced colors mode",
+    "exceptions": "",
+    "tags": [
+      "forced-colors",
+      "legibility",
+      "styling"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-094",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Enable spacebar activation for links styled as buttons to support keyboard users.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "keyboard",
+      "accessibility",
+      "interaction"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-095",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Prevent style leakage in unstyled buttons by strengthening their styling.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "styling",
+      "isolation"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-096",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/button/",
+    "section": "Latest updates",
+    "principle_text": "Support reliable styling for buttons with multiple variants and visited states.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "variants",
+      "styling",
+      "state"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-097",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Accessibility guidance",
+    "principle_text": "Display form controls in the same order in the HTML as they appear on screen; do not reorder them with CSS.",
+    "principle_type": "requirement",
+    "applies_when": "When creating forms to ensure correct screen reader narration",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "order",
+      "HTML",
+      "CSS"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-098",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Accessibility guidance",
+    "principle_text": "Visually align validation messages with their corresponding input fields so users of screen magnifiers can read them quickly.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When providing inline validation feedback",
+    "exceptions": "",
+    "tags": [
+      "validation",
+      "accessibility",
+      "layout",
+      "screen magnifier"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-099",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Accessibility guidance",
+    "principle_text": "Group thematically related form controls inside a <fieldset> element and provide a <legend> as a label for the group.",
+    "principle_type": "requirement",
+    "applies_when": "When building forms with related controls",
+    "exceptions": "",
+    "tags": [
+      "fieldset",
+      "legend",
+      "semantic markup",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-100",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Accessibility guidance",
+    "principle_text": "Use a single <legend> per <fieldset>; place the question or group label inside the legend.",
+    "principle_type": "requirement",
+    "applies_when": "When using fieldsets for questions with radio-button options or similar groups",
+    "exceptions": "",
+    "tags": [
+      "legend",
+      "fieldset",
+      "form design"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-101",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Accessibility guidance",
+    "principle_text": "Employ multiple <fieldset> and <legend> elements for complex forms to maintain clear grouping.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "In forms with several distinct sections or groups",
+    "exceptions": "",
+    "tags": [
+      "complex forms",
+      "fieldset",
+      "legend",
+      "grouping"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-102",
+    "source_title": "uswds - Accessibility guidance",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Accessibility guidance",
+    "principle_text": "Arrange form blocks in a simple vertical layout to aid users with limited vision who may find horizontal scanning difficult.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When designing form layouts for accessibility",
+    "exceptions": "",
+    "tags": [
+      "vertical layout",
+      "accessibility",
+      "form design"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-103",
+    "source_title": "uswds - Disabled states for components in forms",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Disabled states for components in forms",
+    "principle_text": "Avoid using disabled states for form inputs, especially text inputs; keep elements enabled and provide alternative feedback.",
+    "principle_type": "requirement",
+    "applies_when": "when designing forms",
+    "exceptions": "",
+    "tags": [
+      "disabled state",
+      "accessibility",
+      "form"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-104",
+    "source_title": "uswds - Disabled states for components in forms",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Disabled states for components in forms",
+    "principle_text": "Provide contextual helper text, tooltips, helpful error messages, and inline validation to help users correct mistakes and navigate the form.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "feedback",
+      "validation",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-105",
+    "source_title": "uswds - Disabled states for components in forms",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Disabled states for components in forms",
+    "principle_text": "Use disabled states only when they prevent errors or clearly indicate a loading, processing, or unavailable condition (e.g., preventing multiple submissions or showing unavailable dates).",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "disabled state",
+      "error prevention",
+      "loading"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-106",
+    "source_title": "uswds - Disabled states for components in forms",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Disabled states for components in forms",
+    "principle_text": "When a disabled state is used, clearly explain why the element is disabled using helper text or tooltips.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "disabled state",
+      "clarity",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-107",
+    "source_title": "uswds - Disabled states for components in forms",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Disabled states for components in forms",
+    "principle_text": "Support screen reader users and keyboard navigation by indicating disabled elements with aria-disabled=\"true\" instead of the native disabled attribute.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "aria",
+      "accessibility",
+      "disabled state"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-108",
+    "source_title": "uswds - Disabled states for components in forms",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Disabled states for components in forms",
+    "principle_text": "Disable elements programmatically via JavaScript rather than relying solely on the HTML disabled attribute, to control click behavior.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "javascript",
+      "disabled state",
+      "interaction"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-109",
+    "source_title": "uswds - Disabled states for components in forms",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Disabled states for components in forms",
+    "principle_text": "Implement inline validation to provide real-time error feedback and reduce user mistakes.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "validation",
+      "inline",
+      "error prevention"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-110",
+    "source_title": "uswds - Identifying required fields",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Identifying required fields",
+    "principle_text": "Mark required fields with a red asterisk (*)",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "forms",
+      "visual cues",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-111",
+    "source_title": "uswds - Identifying required fields",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Identifying required fields",
+    "principle_text": "Provide a text description at the top of the form explaining that a red asterisk (*) indicates a required field",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "forms",
+      "instructions",
+      "visual cues"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-112",
+    "source_title": "uswds - Identifying required fields",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Identifying required fields",
+    "principle_text": "Add the HTML required attribute to form elements that must be filled out before submission",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "forms",
+      "validation",
+      "HTML"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-113",
+    "source_title": "uswds - Identifying required fields",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Identifying required fields",
+    "principle_text": "Label optional fields with the word \"optional\" in parentheses (e.g., (optional))",
+    "principle_type": "style_preference",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "forms",
+      "visual cues"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-114",
+    "source_title": "uswds - Identifying required fields",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Identifying required fields",
+    "principle_text": "Notify users of missing required fields with an error message or alert that identifies the specific field, and include the error notification in the page title for screen readers",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "forms",
+      "error handling",
+      "accessibility"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-115",
+    "source_title": "uswds - Identifying required fields",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Identifying required fields",
+    "principle_text": "One‑field forms do not need to be marked with a required label or symbol",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when the form contains only a single input field",
+    "exceptions": "",
+    "tags": [
+      "forms",
+      "exceptions"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-116",
+    "source_title": "uswds - Known issues with screen readers",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Known issues with screen readers",
+    "principle_text": "Use aria-labelledby on each input in a fieldset to convey the label, legend, and any additional information, because VoiceOver on iOS does not support fieldset and legend elements.",
+    "principle_type": "requirement",
+    "applies_when": "VoiceOver on iOS",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "ARIA",
+      "screen-reader",
+      "iOS"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-117",
+    "source_title": "uswds - Known issues with screen readers",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Known issues with screen readers",
+    "principle_text": "Include all relevant information in the aria-labelledby value, as it overwrites the default text read by the screen reader.",
+    "principle_type": "requirement",
+    "applies_when": "When using aria-labelledby to replace missing fieldset/legend support",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "ARIA",
+      "screen-reader"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-118",
+    "source_title": "uswds - Known issues with screen readers",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Known issues with screen readers",
+    "principle_text": "Avoid relying on role=\"alert\" for critical alerts on OS X VoiceOver, because it is not supported.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "VoiceOver on OS X",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "ARIA",
+      "screen-reader",
+      "OS X"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-119",
+    "source_title": "uswds - Known issues with screen readers",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Known issues with screen readers",
+    "principle_text": "Use aria-describedby for text input descriptions, but do not depend on it for description changes on focus, as support is partial on OS X VoiceOver.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "VoiceOver on OS X",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "ARIA",
+      "screen-reader"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-120",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Latest updates",
+    "principle_text": "Avoid using disabled form inputs except in rare cases where they improve usability.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "disabled inputs",
+      "usability"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-121",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Latest updates",
+    "principle_text": "Identify required and optional fields; label required fields with a red asterisk and optional fields with the word “optional”.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "form labeling",
+      "required fields",
+      "optional fields"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-122",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Latest updates",
+    "principle_text": "Ensure disabled UI elements meet minimum color contrast; provide fallback colors if contrast is insufficient.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "color contrast",
+      "accessibility",
+      "disabled elements"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "uswds-123",
+    "source_title": "uswds - Latest updates",
+    "url": "https://designsystem.digital.gov/components/form/",
+    "section": "Latest updates",
+    "principle_text": "When styling links as buttons inside forms, ensure the link text color does not match the primary button color and provides sufficient contrast.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "link styling",
+      "contrast",
+      "buttons"
+    ],
+    "source_family": "uswds",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "wcag-001",
+    "source_title": "w3c-wai - Overview",
+    "url": "https://www.w3.org/WAI/tutorials/page-structure/regions/",
+    "section": "Overview",
+    "principle_text": "Mark up different regions of web pages and applications (e.g., header, footer, navigation, main content, complementary content) using appropriate HTML and WAI-ARIA so they can be identified by browsers and assistive technologies.",
+    "principle_type": "requirement",
+    "applies_when": "When building web pages or applications that need to be accessible and interoperable across browsers and assistive technologies.",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "semantic markup",
+      "ARIA",
+      "layout"
+    ],
+    "source_family": "wcag",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "wcag-002",
+    "source_title": "w3c-wai - Page header",
+    "url": "https://www.w3.org/WAI/tutorials/page-structure/regions/",
+    "section": "Page header",
+    "principle_text": "Place a consistent site-wide header at the top of every page containing key elements such as the logo, search function, and navigation options.",
+    "principle_type": "requirement",
+    "applies_when": "When designing the overall layout of a website.",
+    "exceptions": "",
+    "tags": [
+      "layout",
+      "navigation",
+      "branding"
+    ],
+    "source_family": "wcag",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "wcag-003",
+    "source_title": "w3c-wai - Page header",
+    "url": "https://www.w3.org/WAI/tutorials/page-structure/regions/",
+    "section": "Page header",
+    "principle_text": "Use the HTML5 <header> element to semantically define the page header region.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "When marking up the page structure in HTML.",
+    "exceptions": "",
+    "tags": [
+      "semantic HTML",
+      "accessibility"
+    ],
+    "source_family": "wcag",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "wcag-004",
+    "source_title": "w3c-wai - Page header",
+    "url": "https://www.w3.org/WAI/tutorials/page-structure/regions/",
+    "section": "Page header",
+    "principle_text": "Do not rely on a <header> element inside <article> or <section> to provide the WAI-ARIA banner role; add appropriate ARIA roles if needed.",
+    "principle_type": "requirement",
+    "applies_when": "When using <header> within article or section elements.",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "ARIA",
+      "semantic HTML"
+    ],
+    "source_family": "wcag",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "wcag-005",
+    "source_title": "w3c-wai - Page footer",
+    "url": "https://www.w3.org/WAI/tutorials/page-structure/regions/",
+    "section": "Page footer",
+    "principle_text": "Use the HTML5 <footer> element to define a site-wide footer region containing information such as copyright, privacy statements, or disclaimers.",
+    "principle_type": "requirement",
+    "applies_when": "",
+    "exceptions": "",
+    "tags": [
+      "semantic HTML",
+      "footer",
+      "site-wide information"
+    ],
+    "source_family": "wcag",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
+  },
+  {
+    "id": "wcag-006",
+    "source_title": "w3c-wai - Page footer",
+    "url": "https://www.w3.org/WAI/tutorials/page-structure/regions/",
+    "section": "Page footer",
+    "principle_text": "Do not rely on a <footer> element placed inside <article> or <section> to provide the WAI-ARIA contentinfo role or special assistive‑technology behavior.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "when <footer> is nested inside <article> or <section>",
+    "exceptions": "",
+    "tags": [
+      "accessibility",
+      "ARIA",
+      "semantic HTML"
+    ],
+    "source_family": "wcag",
+    "checked_at": "2026-12-06",
+    "review_status": "auto"
   }
 ]
