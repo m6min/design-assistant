@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
   <section id="landing" class="landing" aria-label="Welcome">
@@ -31,7 +31,7 @@
         <circle cx="42" cy="26" r="4" fill="#282B28"/>
         <circle cx="58" cy="26" r="4" fill="#282B28"/>
         <line x1="4" y1="46" x2="256" y2="46" stroke="#282B28" stroke-width="1"/>
-        <rect x="26" y="68" width="112" height="14" rx="4" fill="#F3F983" stroke="#282B28" stroke-width="1.2"/>
+        <rect x="26" y="68" width="112" height="14" rx="4" fill="#E6D263" stroke="#282B28" stroke-width="1.2"/>
         <line x1="26" y1="102" x2="214" y2="102" stroke="#282B28" stroke-width="1.5" stroke-linecap="round"/>
         <line x1="26" y1="120" x2="192" y2="120" stroke="#282B28" stroke-width="1.5" stroke-linecap="round"/>
         <line x1="26" y1="138" x2="148" y2="138" stroke="#282B28" stroke-width="1.5" stroke-linecap="round"/>
@@ -39,7 +39,7 @@
       </svg>
 
       <svg class="art-orb" viewBox="0 0 240 240">
-        <circle cx="120" cy="120" r="82" fill="#F3F983" opacity="0.45"/>
+        <circle cx="120" cy="120" r="82" fill="#E6D263" opacity="0.45"/>
         <circle cx="120" cy="120" r="110" fill="none" stroke="#282B28" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="6 6"/>
       </svg>
 
@@ -47,7 +47,7 @@
         <g transform="translate(50 4)">
           <rect x="0" y="0" width="286" height="210" rx="14" fill="none" stroke="#282B28" stroke-width="1.5"/>
           <rect x="20" y="20" width="112" height="170" rx="8" fill="none" stroke="#282B28" stroke-width="1.2" stroke-dasharray="5 5"/>
-          <rect x="148" y="20" width="118" height="76" rx="8" fill="#F3F983" stroke="#282B28" stroke-width="1.2"/>
+          <rect x="148" y="20" width="118" height="76" rx="8" fill="#E6D263" stroke="#282B28" stroke-width="1.2"/>
           <rect x="148" y="112" width="118" height="78" rx="8" fill="none" stroke="#282B28" stroke-width="1.2"/>
           <line x1="-22" y1="20" x2="-22" y2="190" stroke="#282B28" stroke-width="1.2"/>
           <line x1="-28" y1="20" x2="-16" y2="20" stroke="#282B28" stroke-width="1.2"/>
@@ -160,7 +160,12 @@
         <div class="panel output-panel">
           <div class="output-toolbar">
             <div class="segmented" role="tablist" aria-label="Output view">
-              <button type="button" class="seg-btn active" data-view="preview" role="tab" aria-selected="true">Preview</button>
+              <button type="button" class="seg-btn active" data-view="preview" role="tab" aria-selected="true" aria-label="Preview" title="Preview">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </button>
               <button type="button" class="seg-btn" data-view="html" role="tab" aria-selected="false">HTML</button>
               <button type="button" class="seg-btn" data-view="css" role="tab" aria-selected="false">CSS</button>
             </div>
@@ -196,7 +201,6 @@
           </div>
 
           <div id="empty-state" class="empty-state">
-            <div class="empty-mark" aria-hidden="true"></div>
             <p class="empty-title">No output yet</p>
             <p class="empty-desc">Describe an interface on the left or pick an example prompt to see the live preview and cited design decisions.</p>
           </div>

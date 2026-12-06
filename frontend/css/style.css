@@ -3,7 +3,7 @@
   --bg: #EDF3E8;         /* 60% page canvas */
   --surface: #F7FAF4;    /* 4th neutral: crisp elevated cards & inputs */
   --ink: #282B28;        /* 30% text, borders, structural controls */
-  --accent: #F3F983;     /* 10% primary CTA & high-attention highlights */
+  --accent: #E6D263;     /* 10% primary CTA & high-attention highlights */
   --ink-muted: rgba(40, 43, 40, 0.7);
   --border: rgba(40, 43, 40, 0.16);
   --border-strong: rgba(40, 43, 40, 0.34);
@@ -61,6 +61,7 @@ body {
 .github-link:hover {
   background: var(--accent);
   color: var(--ink);
+  border-color: var(--ink);
   transform: translateY(-1px);
 }
 
@@ -403,7 +404,7 @@ textarea::placeholder {
 textarea:focus {
   outline: none;
   border-color: var(--ink);
-  box-shadow: 0 0 0 3px rgba(243, 249, 131, 0.65);
+  box-shadow: 0 0 0 3px rgba(230, 210, 99, 0.55);
 }
 
 .code-input {
@@ -432,6 +433,7 @@ textarea:focus {
 
 .chip:hover {
   background: var(--accent);
+  color: var(--ink);
   border-color: var(--ink);
 }
 
@@ -504,6 +506,9 @@ textarea:focus {
 }
 
 .seg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   padding: 0.32rem 0.7rem;
   font: inherit;
   font-size: 0.8rem;
@@ -513,6 +518,12 @@ textarea:focus {
   background: transparent;
   color: var(--ink-muted);
   cursor: pointer;
+}
+
+.seg-btn svg {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
 }
 
 .seg-btn.active {
@@ -543,11 +554,13 @@ textarea:focus {
 
 .icon-btn.is-copied {
   background: var(--accent);
+  color: var(--ink);
   border-color: var(--ink);
 }
 
 .icon-btn:hover:not(:disabled) {
   background: var(--accent);
+  color: var(--ink);
   border-color: var(--ink);
 }
 
@@ -564,15 +577,6 @@ textarea:focus {
   align-items: center;
   justify-content: center;
   text-align: center;
-}
-
-.empty-mark {
-  width: 3.25rem;
-  height: 3.25rem;
-  margin-bottom: 1rem;
-  border-radius: 0.85rem;
-  background: var(--accent);
-  border: 1.5px solid var(--ink);
 }
 
 .empty-title {
@@ -695,6 +699,7 @@ iframe {
 
 .badge--accent {
   background: var(--accent);
+  color: var(--ink);
   border-color: var(--ink);
 }
 
@@ -707,6 +712,7 @@ iframe {
 
 .source-link:hover {
   background: var(--accent);
+  color: var(--ink);
 }
 
 .meta-list li {
