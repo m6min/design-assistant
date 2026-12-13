@@ -6,7 +6,7 @@ from app.schemas.principle import PrincipleType, RetrievedPrinciple
 def select_principles(
     brief: DesignBrief,
     candidates: list[RetrievedPrinciple],
-    max_principles: int = 6,
+    max_principles: int = 8,
     max_style_prefs: int = 1,
 ) -> list[RetrievedPrinciple]:
     """Filter candidates so system-specific style preferences don't crowd out core rules."""
