@@ -35,3 +35,27 @@ def assign_groups(items: list[tuple[str, list[float]]],
                 groups[id_a] = groups[id_b] = gid
                 next_group += 1
     return groups
+
+def run_dedupe(threshold: float = SIMILARITY_THRESHOLD) -> None:
+    from sqlalchemy import select
+
+    from app.core.db import SessionLocal
+    from app.models.principle import PrincipleRecord
+    
+    with SessionLocal() as db:
+        rows = db.scalars(
+            select(PrincipleRecord).where(PrincipleRecord.embedding.is_not(None))
+        ).all()
+        items = [(r.id, list(r.embedding)) for r in rows if r.embedding is not None]
+        groups = assign_groups(items, threshold=threshold)
+
+        for r in rows:
+            r.group_id = groups.get(r.id)
+        db.commit()
+
+    unique_groups = len(set(groups.values()))
+    print(f"Scanned {len(rows)} principles: {len(groups)} grouped into {unique_groups} groups.")
+
+
+if __name__ == "__main__":
+    run_dedupe()
