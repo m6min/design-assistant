@@ -9,8 +9,18 @@ from app.schemas.principle import RetrievedPrinciple
 PROMPTS_DIR = Path(__file__).parent / "prompts"
 
 
+def _format_principle(item: RetrievedPrinciple) -> str:
+    p = item.principle
+    parts = [f"[{p.id}] ({p.principle_type.value}) {p.principle_text}"]
+    if p.applies_when:
+        parts.append(f"Applies when: {p.applies_when}")
+    if p.exceptions:
+        parts.append(f"Exceptions: {p.exceptions}")
+    return " | ".join(parts)
+
+
 def format_principles(principles: list[RetrievedPrinciple]) -> str:
-    return "\n".join(f"[{p.principle.id}] {p.principle.principle_text}" for p in principles)
+    return "\n".join(_format_principle(p) for p in principles)
 
 
 def generate_code(
