@@ -33,7 +33,7 @@ class DesignPipeline:
     ) -> GenerateResponse:
         brief = extract_brief(self.llm, task, prompt)
         brief.task = task
-        candidates = self.retriever.search(brief.search_topics)
+        candidates = self.retriever.search(brief.search_topics, limit=18)
         principles = select_principles(brief, candidates)
         design = generate_code(self.llm, brief, principles, existing_html, existing_css)
 
