@@ -259,22 +259,22 @@ body {
 }
 
 .btn-back {
-  padding: 0.42rem 0.85rem;
+  padding: 0.45rem 0.9rem;
   font: inherit;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 500;
-  background: var(--surface);
-  color: var(--ink);
-  border: 1.5px solid var(--border-strong);
+  background: var(--ink);
+  color: var(--bg);
+  border: 1.5px solid var(--ink);
   border-radius: 999px;
   cursor: pointer;
-  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
 }
 
 .btn-back:hover {
-  background: var(--ink);
-  color: var(--bg);
-  border-color: var(--ink);
+  background: var(--accent);
+  color: var(--ink);
+  transform: translateY(-1px);
 }
 
 .tabs {
