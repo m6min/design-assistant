@@ -250,5 +250,19 @@
     "source_family": "editorial",
     "checked_at": "2026-12-06",
     "review_status": "approved"
+  },
+  {
+    "id": "editorial-019",
+    "source_title": "Editorial Guidelines - Icons & Symbols",
+    "url": "https://github.com/m6min/design-assistant",
+    "section": "Iconography",
+    "principle_text": "Avoid using raw emojis as UI icons, navigation symbols, or decorative list bullets; use crisp text labels, minimal geometric CSS accents, or simple consistent symbols instead.",
+    "principle_type": "requirement",
+    "applies_when": "Navigation bars, feature lists, buttons, cards, and headings",
+    "exceptions": "Casual chat or user-generated social reactions where emojis are the content",
+    "tags": ["icons", "emoji", "symbols", "buttons", "cards", "minimal", "navigation"],
+    "source_family": "editorial",
+    "checked_at": "2026-12-13",
+    "review_status": "approved"
   }
 ]
