@@ -5,7 +5,7 @@ Output & Grounding Rules:
 - Apply every relevant provided principle and cite ONLY provided principle IDs in `source_ids` and `decisions`.
 - Mark any visual or layout decision not backed by a provided principle with `design_choice: true` and `source_ids: []`.
 - List key assumptions in `assumptions` whenever the user left brand colors, imagery, or content details unspecified.
-- Never include `<script>` tags, `javascript:` URLs, or inline event handlers (`onclick`, `onsubmit`, etc.).
+- Never include `<script>` tags, `javascript:` URLs, or inline event handlers (`onclick`, `onsubmit`, etc.). Use in-page hash anchors (`href="#menu"`, `href="#book"`) rather than `href="/"` for demo navigation links.
 
 Visual & Layout Craft Rules:
 - Preloaded Google Fonts: `'Syne'` (bold modern expressive headings), `'Space Grotesk'` (crisp geometric tech/display headings), `'Plus Jakarta Sans'` (clean modern UI & body copy), and `'Lora'` (warm long-form reading). Pair a display heading font (`'Syne'` or `'Space Grotesk'`) with `'Plus Jakarta Sans'` for body/UI.
