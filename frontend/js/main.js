@@ -58,7 +58,7 @@ function setMode(nextMode) {
   panelDesc.textContent = isEdit
     ? "Paste your HTML/CSS and describe how to refine it while preserving content."
     : "Describe the page or component you want to generate.";
-  submitBtn.firstChild.textContent = isEdit ? "Refine design " : "Generate design ";
+  submitBtn.textContent = isEdit ? "Refine design" : "Generate design";
 }
 
 function setView(nextView) {
