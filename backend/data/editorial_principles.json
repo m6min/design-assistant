@@ -418,5 +418,33 @@
     "source_family": "editorial",
     "checked_at": "2026-12-13",
     "review_status": "approved"
+  },
+  {
+    "id": "editorial-031",
+    "source_title": "Editorial Guidelines - Intentional Minimalism & Focal Tension",
+    "url": "https://github.com/m6min/design-assistant",
+    "section": "Visual Hierarchy",
+    "principle_text": "Minimalism is clarifying intent, not stripping a page bare: remove decorative noise while preserving deliberate typographic scale, purposeful whitespace, and one dominant focal point so the interface retains visual tension and energy.",
+    "principle_type": "contextual_recommendation",
+    "applies_when": "Minimal landing pages, hero sections, portfolios, and focused product views",
+    "exceptions": "High-density data dashboards or admin tables",
+    "tags": ["minimalism", "hierarchy", "focal point", "whitespace", "visual tension", "clarity"],
+    "source_family": "editorial",
+    "checked_at": "2026-12-14",
+    "review_status": "approved"
+  },
+  {
+    "id": "editorial-032",
+    "source_title": "Editorial Guidelines - Aligned Card Action Baseline",
+    "url": "https://github.com/m6min/design-assistant",
+    "section": "Cards & Alignment",
+    "principle_text": "In side-by-side comparison, pricing, or feature cards, align all primary action buttons along one shared horizontal baseline (`display: flex; flex-direction: column` on each card with `margin-top: auto` on the CTA) rather than letting button vertical positions drift with varying copy length.",
+    "principle_type": "requirement",
+    "applies_when": "Pricing tiers, product grids, feature cards, and side-by-side comparison layouts",
+    "exceptions": "Masonry or single-column vertical feeds",
+    "tags": ["cards", "pricing", "alignment", "flexbox", "buttons", "comparison", "baseline"],
+    "source_family": "editorial",
+    "checked_at": "2026-12-14",
+    "review_status": "approved"
   }
 ]
