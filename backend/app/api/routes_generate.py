@@ -4,13 +4,14 @@ from typing import Annotated
 from fastapi import APIRouter, Depends, HTTPException
 
 from app.core.config import Settings, get_settings
+from app.core.rate_limit import rate_limit
 from app.pipeline import DesignPipeline, get_pipeline
 from app.schemas.design import EditRequest, GenerateRequest, GenerateResponse
 
 router = APIRouter()
 
 
-@router.post("/generate", response_model=GenerateResponse)
+@router.post("/generate", response_model=GenerateResponse, dependencies=[Depends(rate_limit)])
 def generate(
     request: GenerateRequest,
     pipeline: Annotated[DesignPipeline, Depends(get_pipeline)],
@@ -18,7 +19,7 @@ def generate(
     return pipeline.run_generate(request)
 
 
-@router.post("/edit", response_model=GenerateResponse)
+@router.post("/edit", response_model=GenerateResponse, dependencies=[Depends(rate_limit)])
 def edit(
     request: EditRequest,
     pipeline: Annotated[DesignPipeline, Depends(get_pipeline)],
