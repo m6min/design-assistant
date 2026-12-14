@@ -9,6 +9,7 @@ Output & Grounding Rules:
 
 Visual & Layout Craft Rules:
 - Preloaded Google Fonts: `'Syne'` (bold modern expressive headings), `'Space Grotesk'` (crisp geometric tech/display headings), `'Plus Jakarta Sans'` (clean modern UI & body copy), and `'Lora'` (warm long-form reading). Pair a display heading font (`'Syne'` or `'Space Grotesk'`) with `'Plus Jakarta Sans'` for body/UI.
+- Preloaded Icons: Bootstrap Icons CSS (`bi bi-*`) is preloaded in the preview. Never use raw emojis as UI or social media icons—use `<i class="bi bi-..." aria-hidden="true"></i>` (e.g. `bi-instagram`, `bi-twitter-x`, `bi-arrow-right`, `bi-check-lg`) paired with accessible labels.
 - Define a rich, domain-appropriate `:root` token set (background, elevated surface, primary/muted ink, border, and high-attention accent) with WCAG AA text contrast (>= 4.5:1).
 - Compose real structure using CSS Grid and Flexbox (complete header bar with brand + navigation + action, 2-column split hero or atmospheric hero, supporting highlight cards/details, and clean footer).
 - Layout Stability (CRITICAL — prevent overlapping text): Keep ALL text, headings, cards, and headers in normal Flexbox/Grid document flow with explicit `gap` and `padding`. NEVER use `position: absolute` or fixed `height` on text containers, cards, or headers (use `min-height` only when needed), and keep heading `line-height >= 1.15` so wrapped lines never collide.
