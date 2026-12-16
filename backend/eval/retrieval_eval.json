@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q-01",
+    "note": "Synonym query: tests semantic search ('comfortable reading width' -> line length)",
+    "topics": ["comfortable reading width", "readable body text"],
+    "expected_ids": ["govuk-025"]
+  },
+  {
+    "id": "q-02",
+    "note": "Synonym query: 'phones' -> 'small screens' / 'mobile'",
+    "topics": ["text legibility on phones", "small screen typography"],
+    "expected_ids": ["govuk-001", "govuk-006"]
+  },
+  {
+    "id": "q-03",
+    "note": "Exact + concept: 60-30-10 color distribution",
+    "topics": ["60-30-10 color balance", "primary accent proportion"],
+    "expected_ids": ["editorial-001"]
+  },
+  {
+    "id": "q-04",
+    "note": "Mobile tap size / touch target usability",
+    "topics": ["mobile button tap target size", "touch usability"],
+    "expected_ids": ["editorial-008"]
+  },
+  {
+    "id": "q-05",
+    "note": "Domain color archetype: restaurant / kebab shop",
+    "topics": ["kebab restaurant warm color palette", "hospitality colors"],
+    "expected_ids": ["editorial-023"]
+  },
+  {
+    "id": "q-06",
+    "note": "Full-bleed header and footer background bands",
+    "topics": ["full width header background", "contrasting footer section"],
+    "expected_ids": ["editorial-011"]
+  },
+  {
+    "id": "q-07",
+    "note": "Pricing / comparison card button alignment",
+    "topics": ["pricing card button alignment", "comparison cards"],
+    "expected_ids": ["editorial-032"]
+  },
+  {
+    "id": "q-08",
+    "note": "Form UX: disabled inputs and inline validation",
+    "topics": ["disabled form inputs", "inline validation error feedback"],
+    "expected_ids": ["uswds-103", "uswds-109"]
+  },
+  {
+    "id": "q-09",
+    "note": "Icons and avoiding raw emojis",
+    "topics": ["ui icons instead of emojis", "familiar navigation symbols"],
+    "expected_ids": ["editorial-016", "editorial-019"]
+  },
+  {
+    "id": "q-10",
+    "note": "Healthcare / clinic trustworthy color palette",
+    "topics": ["medical clinic trustworthy colors", "healthcare booking UI"],
+    "expected_ids": ["editorial-028"]
+  }
+]
