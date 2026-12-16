@@ -144,13 +144,13 @@
     "source_title": "Editorial Guidelines - Full-Bleed Section Backgrounds",
     "url": "https://github.com/m6min/design-assistant",
     "section": "Layout & Structure",
-    "principle_text": "Whenever a header, footer, or section uses a background color different from the page body, stretch its outer wrapper across 100% of the viewport width with zero outer side/top/bottom gaps, and constrain only its inner content container.",
+    "principle_text": "Whenever a header, footer, or section uses a background color different from the page body, stretch its outer wrapper across 100% of the viewport width with zero outer side/top/bottom gaps, constrain only its inner content container, and always give that inner container generous horizontal padding (at least 1.5rem on mobile, wider on desktop) so text never touches the viewport edges.",
     "principle_type": "requirement",
     "applies_when": "Headers, footers, navigation bars, and contrasting background sections",
     "exceptions": "Explicitly requested floating card or bento-box layouts",
-    "tags": ["layout", "full-width", "header", "footer", "section", "background"],
+    "tags": ["layout", "full-width", "header", "footer", "section", "background", "padding"],
     "source_family": "editorial",
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-16",
     "review_status": "approved"
   },
   {
