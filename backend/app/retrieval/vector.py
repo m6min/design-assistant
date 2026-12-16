@@ -26,9 +26,6 @@ class VectorRetriever:
         with SessionLocal() as db:
             rows = db.execute(stmt).all()
 
-        # GÖREV: `rows` içindeki her `(record, dist)` ikilisini
-        # `RetrievedPrinciple` listesine çevirip döndür.
-        # İpucu: mesafe küçükse benzerlik büyüktür -> score = 1.0 - float(dist)
         return [
             RetrievedPrinciple(principle=Principle.model_validate(record, from_attributes=True),
                             score=1.0 - float(dist))
