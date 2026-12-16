@@ -7,6 +7,11 @@ def test_detects_script() -> None:
     assert check_no_scripts(d)
 
 
+def test_detects_javascript_url() -> None:
+    d = GeneratedDesign(html='<a href="javascript:alert(1)">Click</a>', css="")
+    assert check_no_scripts(d)
+
+
 def test_unknown_source_id() -> None:
     d = GeneratedDesign(html="", css="", source_ids=["missing"])
     assert check_source_ids(d, {"known"})

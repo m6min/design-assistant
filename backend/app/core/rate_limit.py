@@ -16,8 +16,10 @@ class RateLimiter:
         self._hits[key] = [t for t in self._hits[key] if now - t < self.window_seconds]
 
         if len(self._hits[key]) >= self.max_requests:
-            raise HTTPException(status_code=429,
-                                detail="Too many request. Try again shortly.")
+            raise HTTPException(
+                status_code=429,
+                detail="Too many requests. Try again shortly.",
+            )
         else:
             self._hits[key].append(now)
 

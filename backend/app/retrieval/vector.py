@@ -27,7 +27,9 @@ class VectorRetriever:
             rows = db.execute(stmt).all()
 
         return [
-            RetrievedPrinciple(principle=Principle.model_validate(record, from_attributes=True),
-                            score=1.0 - float(dist))
+            RetrievedPrinciple(
+                principle=Principle.model_validate(record, from_attributes=True),
+                score=1.0 - float(dist),
+            )
             for record, dist in rows
         ]

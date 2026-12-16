@@ -4,7 +4,7 @@ from html.parser import HTMLParser
 
 from app.schemas.design import GeneratedDesign
 
-SCRIPT_PATTERN = re.compile(r"<script\b|\son\w+\s*=", re.IGNORECASE)
+SCRIPT_PATTERN = re.compile(r"<script\b|\son\w+\s*=|javascript\s*:", re.IGNORECASE)
 
 
 def check_no_scripts(design: GeneratedDesign) -> list[str]:

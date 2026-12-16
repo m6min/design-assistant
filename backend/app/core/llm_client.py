@@ -2,7 +2,7 @@
 import json
 from typing import Protocol, TypeVar
 
-from openai import OpenAI
+from openai import BadRequestError, OpenAI
 from pydantic import BaseModel, ValidationError
 
 from app.core.config import Settings
@@ -46,25 +46,43 @@ class GroqLLMClient:
         ]
 
         for attempt in range(2):
-            response = self._client.chat.completions.create(
-                model=self._model,
-                messages=messages,  # type: ignore[arg-type]
-                response_format={"type": "json_object"},
-                temperature=0.5,
-                max_tokens=8192,
-            )
+            try:
+                response = self._client.chat.completions.create(
+                    model=self._model,
+                    messages=messages,  # type: ignore[arg-type]
+                    response_format={"type": "json_object"},
+                    temperature=0.5,
+                    max_tokens=8192,
+                )
+            except BadRequestError as err:
+                if attempt == 1:
+                    raise
+                messages.append(
+                    {
+                        "role": "user",
+                        "content": (
+                            f"Your previous output was not valid JSON ({err.message}). "
+                            "Return ONLY a valid, complete JSON object matching the schema."
+                        ),
+                    }
+                )
+                continue
+
             content = response.choices[0].message.content or "{}"
             try:
                 return schema.model_validate_json(content)
             except ValidationError as err:
                 if attempt == 1:
                     raise
-                messages.extend([{"role": "assistant",
-                                "content": content},
-                                {
-                            "role":"user",
-                            "content":f"Validation error {err}\nFix and return ONLY valid JSON."
-                                }])
+                messages.extend(
+                    [
+                        {"role": "assistant", "content": content},
+                        {
+                            "role": "user",
+                            "content": f"Validation error: {err}\nFix and return ONLY valid JSON.",
+                        },
+                    ]
+                )
 
         raise RuntimeError("Unreachable")
 

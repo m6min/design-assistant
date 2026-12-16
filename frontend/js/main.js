@@ -218,6 +218,15 @@ document.querySelectorAll("[data-example]").forEach((chip) => {
 
 promptInput.addEventListener("input", updateCharCount);
 
+const FONTS_LINK =
+  "https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap";
+const ICONS_LINK =
+  "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css";
+
+function buildStandaloneHtml(html, css) {
+  return `<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <title>Generated Design</title>\n  <link rel="stylesheet" href="${FONTS_LINK}">\n  <link rel="stylesheet" href="${ICONS_LINK}">\n  <style>\n${css}\n  </style>\n</head>\n<body>\n${html}\n</body>\n</html>\n`;
+}
+
 copyBtn.addEventListener("click", async () => {
   if (!lastResult) return;
   const text =
@@ -225,7 +234,7 @@ copyBtn.addEventListener("click", async () => {
       ? lastResult.css
       : activeView === "html"
         ? lastResult.html
-        : `<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<style>\n${lastResult.css}\n</style>\n</head>\n<body>\n${lastResult.html}\n</body>\n</html>`;
+        : buildStandaloneHtml(lastResult.html, lastResult.css);
   await navigator.clipboard.writeText(text);
   const copyIcon = copyBtn.querySelector(".icon-copy");
   const checkIcon = copyBtn.querySelector(".icon-check");
@@ -243,11 +252,7 @@ copyBtn.addEventListener("click", async () => {
 
 downloadBtn.addEventListener("click", () => {
   if (!lastResult) return;
-  const fontsLink =
-    "https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap";
-  const iconsLink =
-    "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css";
-  const fullHtml = `<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <title>Generated Design</title>\n  <link rel="stylesheet" href="${fontsLink}">\n  <link rel="stylesheet" href="${iconsLink}">\n  <style>\n${lastResult.css}\n  </style>\n</head>\n<body>\n${lastResult.html}\n</body>\n</html>\n`;
+  const fullHtml = buildStandaloneHtml(lastResult.html, lastResult.css);
   const blob = new Blob([fullHtml], { type: "text/html;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
