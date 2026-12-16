@@ -2,7 +2,7 @@
 from datetime import date
 
 from pgvector.sqlalchemy import Vector
-from sqlalchemy import ARRAY, Date, String, Text
+from sqlalchemy import ARRAY, Date, Index, String, Text
 from sqlalchemy.dialects.postgresql import TSVECTOR
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
@@ -33,3 +33,13 @@ class PrincipleRecord(Base):
     group_id: Mapped[str | None] = mapped_column(String, nullable=True)
     search_vector: Mapped[str | None] = mapped_column(TSVECTOR, nullable=True)
     embedding: Mapped[list[float] | None] = mapped_column(Vector(EMBEDDING_DIM), nullable=True)
+
+    __table_args__ = (
+        Index("ix_principles_search_vector", "search_vector", postgresql_using="gin"),
+        Index(
+            "ix_principles_embedding",
+            "embedding",
+            postgresql_using="hnsw",
+            postgresql_ops={"embedding": "vector_cosine_ops"},
+        ),
+    )
