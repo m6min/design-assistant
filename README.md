@@ -106,14 +106,17 @@ LLM_API_KEY=gsk_your_key_here
 RETRIEVER=hybrid
 ```
 
-### Option B — Full Docker Compose
+### Option B — One-Command Docker Compose
 
 ```bash
 cp backend/.env.example backend/.env
 docker compose up --build
 ```
 
+Docker Compose waits for PostgreSQL (`pg_isready`), automatically runs Alembic migrations, loads and deduplicates all 225 principles, and starts both services:
+
 - **Frontend (Nginx + `/api` proxy):** http://localhost:8080
+- **Benchmarks & Showcase:** http://localhost:8080/showcase.html
 - **Backend API:** http://localhost:8000/docs
 
 ---

@@ -1,3 +1,5 @@
+import { API_BASE_URL } from "./config.js";
+
 async function parseError(res) {
   let detail = "";
   try {
@@ -19,8 +21,8 @@ async function parseError(res) {
   return `Request failed (${res.status}).`;
 }
 
-async function postJson(url, payload) {
-  const res = await fetch(url, {
+async function postJson(path, payload) {
+  const res = await fetch(`${API_BASE_URL}${path}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(payload),

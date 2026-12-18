@@ -20,13 +20,21 @@ class RateLimiter:
                 status_code=429,
                 detail="Too many requests. Try again shortly.",
             )
-        else:
-            self._hits[key].append(now)
+        self._hits[key].append(now)
+
+
+def extract_client_ip(request: Request) -> str:
+    """Resolve client IP behind reverse proxies (Nginx, Render, Railway) or direct connections."""
+    forwarded = request.headers.get("x-forwarded-for", "")
+    if forwarded:
+        first_ip = forwarded.split(",", 1)[0].strip()
+        if first_ip:
+            return first_ip
+    return request.client.host if request.client else "unknown"
 
 
 limiter = RateLimiter(max_requests=5, window_seconds=60)
 
 
 def rate_limit(request: Request) -> None:
-    ip = request.client.host if request.client else "unknown"
-    limiter.check(ip)
+    limiter.check(extract_client_ip(request))
