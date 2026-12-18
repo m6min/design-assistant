@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benchmarks &amp; Showcase — Design Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+  <div class="showcase-page">
+    <header class="topbar">
+      <div class="topbar-left">
+        <a href="/" class="btn-back" style="text-decoration: none;">&larr; Home</a>
+      </div>
+
+      <div class="topbar-right">
+        <a
+          class="github-link"
+          href="https://github.com/m6min/design-assistant"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View source code on GitHub"
+        >
+          <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="showcase-container">
+      <section class="showcase-hero">
+        <h1 class="showcase-title">Benchmarks &amp; Showcase</h1>
+        <p class="showcase-subtitle">
+          Measured retrieval accuracy over 225 curated UI/UX principles and fair side-by-side comparisons using the exact same model (<code>openai/gpt-oss-120b</code>, <code>temp = 0.5</code>).
+        </p>
+
+        <div class="stat-grid">
+          <div class="panel stat-card">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Hybrid Recall@5 &amp; @10</span>
+          </div>
+          <div class="panel stat-card">
+            <span class="stat-value">69.3 ms</span>
+            <span class="stat-label">Avg Hybrid Retrieval</span>
+          </div>
+          <div class="panel stat-card">
+            <span class="stat-value">225</span>
+            <span class="stat-label">Indexed Design Principles</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel benchmark-card" aria-labelledby="bench-heading">
+        <div class="benchmark-header">
+          <h2 id="bench-heading" class="section-heading">Recall@k Curve: FTS vs. Vector vs. Hybrid (RRF)</h2>
+          <p class="section-desc">Measured across 10 keyword and paraphrased UI queries over 225 principles (<code>uv run python -m eval.run_eval</code>).</p>
+        </div>
+
+        <div class="curve-wrap">
+          <svg class="curve-svg" viewBox="0 0 680 314" role="img" aria-label="Recall at k line chart comparing PostgreSQL FTS, pgvector, and Hybrid RRF from k=1 to k=10">
+            <!-- Dotted horizontal & vertical gridlines -->
+            <g class="curve-grid">
+              <line x1="64" y1="32" x2="636" y2="32"/>
+              <line x1="64" y1="84.5" x2="636" y2="84.5"/>
+              <line x1="64" y1="137" x2="636" y2="137"/>
+              <line x1="64" y1="189.5" x2="636" y2="189.5"/>
+              <line x1="110" y1="32" x2="110" y2="242"/>
+              <line x1="275" y1="32" x2="275" y2="242"/>
+              <line x1="440" y1="32" x2="440" y2="242"/>
+              <line x1="605" y1="32" x2="605" y2="242"/>
+            </g>
+
+            <!-- Solid X and Y axes -->
+            <g class="curve-axes">
+              <line x1="64" y1="24" x2="64" y2="242"/>
+              <line x1="64" y1="242" x2="640" y2="242"/>
+            </g>
+
+            <g class="curve-labels" text-anchor="end">
+              <text x="54" y="36">100%</text>
+              <text x="54" y="88.5">75%</text>
+              <text x="54" y="141">50%</text>
+              <text x="54" y="193.5">25%</text>
+              <text x="54" y="246">0%</text>
+            </g>
+
+            <!-- X-axis labels & axis titles -->
+            <g class="curve-labels" text-anchor="middle">
+              <text x="110" y="264">k = 1</text>
+              <text x="275" y="264">k = 3</text>
+              <text x="440" y="264">k = 5</text>
+              <text x="605" y="264">k = 10</text>
+            </g>
+            <text x="350" y="294" text-anchor="middle" class="curve-axis-title">Top-k Retrieved Principles (k)</text>
+            <text x="16" y="137" text-anchor="middle" transform="rotate(-90 16 137)" class="curve-axis-title">Recall (%)</text>
+
+            <!-- Subtle area under Hybrid RRF curve -->
+            <path
+              d="M 110 84.5 C 165 84.5, 220 63.5, 275 63.5 C 330 63.5, 385 32, 440 32 L 605 32 L 605 242 L 110 242 Z"
+              fill="#F3F983"
+              opacity="0.22"
+            />
+
+            <!-- PostgreSQL FTS: 65% -> 75% -> 75% -> 75% -->
+            <path
+              d="M 110 105.5 C 165 105.5, 220 84.5, 275 84.5 L 440 84.5 L 605 84.5"
+              fill="none"
+              stroke="rgba(40, 43, 40, 0.45)"
+              stroke-width="2.2"
+              stroke-dasharray="6 5"
+            />
+
+            <!-- pgvector (bge-small): 75% -> 80% -> 95% -> 100% -->
+            <path
+              d="M 110 84.5 C 165 84.5, 220 74, 275 74 C 330 74, 385 42.5, 440 42.5 C 495 42.5, 550 32, 605 32"
+              fill="none"
+              stroke="#0F766E"
+              stroke-width="2.6"
+            />
+
+            <!-- Hybrid (FTS + Vector + RRF): 75% -> 85% -> 100% -> 100% -->
+            <path
+              d="M 110 84.5 C 165 84.5, 220 63.5, 275 63.5 C 330 63.5, 385 32, 440 32 L 605 32"
+              fill="none"
+              stroke="#282B28"
+              stroke-width="3.2"
+            />
+
+            <!-- Data points: FTS -->
+            <g fill="#F7FAF4" stroke="rgba(40, 43, 40, 0.55)" stroke-width="2">
+              <circle cx="110" cy="105.5" r="4"/>
+              <circle cx="275" cy="84.5" r="4"/>
+              <circle cx="440" cy="84.5" r="4"/>
+              <circle cx="605" cy="84.5" r="4"/>
+            </g>
+
+            <!-- Data points: pgvector -->
+            <g fill="#0F766E" stroke="#F7FAF4" stroke-width="1.5">
+              <circle cx="110" cy="84.5" r="4.5"/>
+              <circle cx="275" cy="74" r="4.5"/>
+              <circle cx="440" cy="42.5" r="4.5"/>
+              <circle cx="605" cy="32" r="4.5"/>
+            </g>
+
+            <!-- Data points: Hybrid RRF -->
+            <g fill="#F3F983" stroke="#282B28" stroke-width="2.2">
+              <circle cx="110" cy="84.5" r="5.5"/>
+              <circle cx="275" cy="63.5" r="5.5"/>
+              <circle cx="440" cy="32" r="5.5"/>
+              <circle cx="605" cy="32" r="5.5"/>
+            </g>
+
+            <!-- Key value annotations -->
+            <g class="curve-values">
+              <text x="110" y="123" text-anchor="middle" fill="rgba(40, 43, 40, 0.65)">65%</text>
+              <text x="605" y="102" text-anchor="middle" fill="rgba(40, 43, 40, 0.65)">75%</text>
+              <text x="275" y="51" text-anchor="middle" fill="#282B28" font-weight="600">85%</text>
+              <text x="440" y="20" text-anchor="middle" fill="#282B28" font-weight="600">100%</text>
+              <text x="605" y="20" text-anchor="middle" fill="#282B28" font-weight="600">100%</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="curve-legend">
+          <div class="legend-item">
+            <span class="legend-swatch legend-swatch--hybrid"></span>
+            <span><strong>Hybrid (FTS + Vector + RRF)</strong> &middot; 75% &rarr; 85% &rarr; 100% &rarr; 100% &middot; 85.1 ms</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-swatch legend-swatch--vector"></span>
+            <span><code>pgvector</code> (<code>bge-small</code>) &middot; 75% &rarr; 80% &rarr; 95% &rarr; 100% &middot; 71.4 ms</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-swatch legend-swatch--fts"></span>
+            <span>PostgreSQL FTS &middot; 65% &rarr; 75% &rarr; 75% &rarr; 75% &middot; 37.4 ms</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="comparisons" aria-labelledby="compare-heading">
+        <div class="comparisons-intro">
+          <h2 id="compare-heading" class="section-heading">Side-by-Side Output Comparisons</h2>
+          <p class="section-desc">Same prompt, same model, first valid output — comparing raw ungrounded generation against Design Assistant.</p>
+        </div>
+
+        <article class="panel compare-card">
+          <div class="compare-prompt">
+            <span class="badge badge--accent">Case 01 &middot; Hero &amp; Header</span>
+            <p class="prompt-quote">&ldquo;Create a single-screen hero section with a top navigation header for an artisan coffee roastery, featuring a headline, short brand intro, and a primary order button.&rdquo;</p>
+          </div>
+
+          <div class="compare-grid">
+            <figure class="compare-figure">
+              <figcaption class="compare-caption">Raw Model (Without RAG)</figcaption>
+              <div class="compare-frame">
+                <img src="assets/case1-raw.png" alt="Raw LLM output for coffee roastery hero">
+              </div>
+            </figure>
+
+            <figure class="compare-figure">
+              <figcaption class="compare-caption compare-caption--rag">Design Assistant (Hybrid RAG)</figcaption>
+              <div class="compare-frame compare-frame--rag">
+                <img src="assets/case1-rag.jpg" alt="Design Assistant output for coffee roastery hero">
+              </div>
+            </figure>
+          </div>
+        </article>
+
+        <article class="panel compare-card">
+          <div class="compare-prompt">
+            <span class="badge badge--accent">Case 02 &middot; Book Review Feed</span>
+            <p class="prompt-quote">&ldquo;Design a book review feed section with three review cards, showing book title, author, reviewer note, and a read-more action, using #FAF8F5, #1F2421, and #2D6A4F.&rdquo;</p>
+          </div>
+
+          <div class="compare-grid">
+            <figure class="compare-figure">
+              <figcaption class="compare-caption">Raw Model (Without RAG)</figcaption>
+              <div class="compare-frame">
+                <img src="assets/case2-raw.png" alt="Raw LLM output for book review feed">
+              </div>
+            </figure>
+
+            <figure class="compare-figure">
+              <figcaption class="compare-caption compare-caption--rag">Design Assistant (Hybrid RAG)</figcaption>
+              <div class="compare-frame compare-frame--rag">
+                <img src="assets/case2-rag.png" alt="Design Assistant output for book review feed">
+              </div>
+            </figure>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

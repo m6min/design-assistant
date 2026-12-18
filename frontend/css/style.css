@@ -793,3 +793,362 @@ iframe {
     padding: 1rem;
   }
 }
+
+/* ---------------- Showcase & Benchmarks Page ---------------- */
+
+.showcase-page {
+  min-height: 100svh;
+  background: var(--bg);
+}
+
+.showcase-container {
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.showcase-title {
+  margin: 0;
+  font-family: "Syne", system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.showcase-subtitle {
+  margin: 0.75rem 0 0;
+  max-width: 62ch;
+  font-size: 1rem;
+  color: var(--ink-muted);
+}
+
+.showcase-subtitle code,
+.section-desc code,
+.chart-name code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  padding: 0.1rem 0.35rem;
+  background: rgba(40, 43, 40, 0.07);
+  border-radius: 0.3rem;
+}
+
+.stat-grid {
+  margin-top: 1.75rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.stat-card {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat-value {
+  font-family: "Syne", system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  line-height: 1.1;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+}
+
+.benchmark-card,
+.compare-card {
+  padding: 1.5rem;
+}
+
+.section-heading {
+  margin: 0;
+  font-family: "Syne", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.section-desc {
+  margin: 0.35rem 0 0;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.chart-list {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.chart-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.chart-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.chart-numbers {
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.bar-track {
+  width: 100%;
+  height: 0.95rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.bar-fill--muted {
+  background: rgba(40, 43, 40, 0.32);
+}
+
+.bar-fill--ink {
+  background: var(--ink);
+}
+
+.bar-fill--accent {
+  background: var(--accent);
+  border-right: 1.5px solid var(--ink);
+}
+
+.comparisons {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.compare-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.prompt-quote {
+  margin: 0;
+  font-size: 0.975rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.compare-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.compare-caption {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.compare-caption--rag {
+  color: var(--ink);
+}
+
+.compare-frame {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.compare-frame--rag {
+  border: 2px solid var(--ink);
+}
+
+.compare-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.landing-top-actions {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.landing-top-actions .github-link--floating {
+  position: static;
+}
+
+.showcase-nav-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--accent);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.showcase-nav-link:hover {
+  background: rgba(237, 243, 232, 0.9);
+  transform: translateY(-1px);
+}
+
+.showcase-nav-link:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .showcase-container {
+    padding: 1.5rem 1rem 3rem;
+    gap: 1.5rem;
+  }
+
+  .stat-grid,
+  .compare-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    padding: 1rem 1.25rem;
+  }
+
+  .benchmark-card,
+  .compare-card {
+    padding: 1.1rem;
+  }
+
+  .chart-meta {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .chart-numbers {
+    font-size: 0.82rem;
+  }
+
+  .prompt-quote {
+    font-size: 0.9rem;
+  }
+
+  .landing-top-actions {
+    top: 1rem;
+    right: 1rem;
+  }
+}
+
+/* ---------------- Recall@k SVG Curve Chart ---------------- */
+
+.curve-wrap {
+  margin-top: 1.5rem;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.curve-svg {
+  display: block;
+  width: 100%;
+  min-width: 30rem;
+  height: auto;
+  font-family: "Poppins", system-ui, sans-serif;
+}
+
+.curve-grid line {
+  stroke: rgba(40, 43, 40, 0.22);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.curve-axes line {
+  stroke: rgba(40, 43, 40, 0.55);
+  stroke-width: 1.5;
+}
+
+.curve-axis-title {
+  font-size: 11.5px;
+  font-weight: 600;
+  fill: var(--ink-muted);
+}
+
+.curve-labels text {
+  font-size: 12px;
+  fill: var(--ink-muted);
+}
+
+.curve-values text {
+  font-size: 11.5px;
+}
+
+.curve-legend {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--ink);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.legend-swatch {
+  width: 1.5rem;
+  height: 0.25rem;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.legend-swatch--hybrid {
+  background: var(--ink);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.legend-swatch--vector {
+  background: #0F766E;
+}
+
+.legend-swatch--fts {
+  height: 0;
+  border-top: 2.5px dashed rgba(40, 43, 40, 0.5);
+}
