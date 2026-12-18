@@ -61,6 +61,34 @@ function setMode(nextMode) {
   submitBtn.textContent = isEdit ? "Refine design" : "Generate design";
 }
 
+function formatCss(raw) {
+  if (!raw || raw.includes("\n")) return raw.trim();
+  return raw
+    .replace(/\s*\{\s*/g, " {\n  ")
+    .replace(/;\s*/g, ";\n  ")
+    .replace(/\s*\}\s*/g, "\n}\n\n")
+    .replace(/\n {2}\n\}/g, "\n}")
+    .trim();
+}
+
+function formatHtml(raw) {
+  if (!raw || raw.includes("\n")) return raw.trim();
+  const voidTags = /^<(area|base|br|col|embed|hr|img|input|link|meta|param|source|track|wbr)\b/i;
+  const tokens = raw.replace(/>\s*</g, ">\n<").split("\n");
+  let indent = 0;
+  return tokens
+    .map((line) => {
+      const trimmed = line.trim();
+      if (/^<\//.test(trimmed)) indent = Math.max(0, indent - 1);
+      const out = "  ".repeat(indent) + trimmed;
+      if (/^<[a-z][^>]*>$/i.test(trimmed) && !/\/>$/.test(trimmed) && !voidTags.test(trimmed) && !/<\/[^>]+>$/.test(trimmed)) {
+        indent += 1;
+      }
+      return out;
+    })
+    .join("\n");
+}
+
 function setView(nextView) {
   activeView = nextView;
   document.querySelectorAll("[data-view]").forEach((btn) => {
@@ -78,7 +106,8 @@ function setView(nextView) {
   } else {
     previewStage.hidden = true;
     codeStage.hidden = false;
-    codeOutput.textContent = activeView === "html" ? lastResult.html : lastResult.css;
+    codeOutput.textContent =
+      activeView === "html" ? formatHtml(lastResult.html) : formatCss(lastResult.css);
   }
 }
 
@@ -224,17 +253,17 @@ const ICONS_LINK =
   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css";
 
 function buildStandaloneHtml(html, css) {
-  return `<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <title>Generated Design</title>\n  <link rel="stylesheet" href="${FONTS_LINK}">\n  <link rel="stylesheet" href="${ICONS_LINK}">\n  <style>\n${css}\n  </style>\n</head>\n<body>\n${html}\n</body>\n</html>\n`;
+  const prettyHtml = formatHtml(html);
+  const prettyCss = formatCss(css);
+  return `<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <title>Generated Design</title>\n  <link rel="stylesheet" href="${FONTS_LINK}">\n  <link rel="stylesheet" href="${ICONS_LINK}">\n  <style>\n${prettyCss}\n  </style>\n</head>\n<body>\n${prettyHtml}\n</body>\n</html>\n`;
 }
 
 copyBtn.addEventListener("click", async () => {
   if (!lastResult) return;
   const text =
     activeView === "css"
-      ? lastResult.css
-      : activeView === "html"
-        ? lastResult.html
-        : buildStandaloneHtml(lastResult.html, lastResult.css);
+      ? formatCss(lastResult.css)
+      : buildStandaloneHtml(lastResult.html, lastResult.css);
   await navigator.clipboard.writeText(text);
   const copyIcon = copyBtn.querySelector(".icon-copy");
   const checkIcon = copyBtn.querySelector(".icon-check");
