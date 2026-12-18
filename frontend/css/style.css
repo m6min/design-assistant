@@ -221,6 +221,14 @@ body {
   color: var(--ink-muted);
 }
 
+.model-highlight {
+  background: var(--accent);
+  color: var(--ink);
+  font-weight: 600;
+  padding: 0.05em 0.42em;
+  border-radius: 0.3rem;
+}
+
 .hero-actions {
   margin-top: 2.75rem;
   display: flex;
