@@ -1,15 +1,20 @@
-# Design Assistant
-
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-F3F983?style=for-the-badge&logo=vercel&logoColor=282B28&labelColor=282B28)](https://design-assistant-demo-lake.vercel.app)
+[![Showcase](https://img.shields.io/badge/Benchmarks_%26-Showcase-EDF3E8?style=for-the-badge&labelColor=282B28)](https://design-assistant-demo-lake.vercel.app/showcase.html)
 [![CI](https://github.com/m6min/design-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/m6min/design-assistant/actions/workflows/ci.yml)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-282B28?logo=python&logoColor=F3F983)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![PostgreSQL + pgvector](https://img.shields.io/badge/PostgreSQL_16-pgvector-336791?logo=postgresql&logoColor=white)](https://github.com/pgvector/pgvector)
 [![Quick Start](https://img.shields.io/badge/Jump_to-Quick_Start-F3F983?labelColor=282B28)](#quick-start)
-[![Benchmarks](https://img.shields.io/badge/Jump_to-Evaluation-EDF3E8?labelColor=282B28)](#retrieval-evaluation)
+
+# Design Assistant
 
 **Design Assistant** is a Retrieval-Augmented Generation (RAG) web application that turns natural-language prompts into clean, accessible HTML & CSS—or refines existing code—while explaining every design decision with cited UI/UX guidelines.
 
 Instead of relying purely on an LLM's ungrounded defaults, it retrieves applicable rules from a curated knowledge base of **225 design principles** using hybrid search (PostgreSQL Full-Text Search + `pgvector` semantic similarity + Reciprocal Rank Fusion).
+
+## Why I Built This
+
+I built this project to genuinely understand how a RAG system works under the hood—from embedding real guidelines to combining keyword and vector search, measuring retrieval quality with metrics like `Recall@k`, and adding practical guardrails—by shipping a focused, useful tool from scratch in plain Python instead of hiding the logic behind heavy frameworks.
 
 ---
 
@@ -50,11 +55,11 @@ flowchart LR
 
 Evaluated across a benchmark of keyword and synonym/paraphrase UI queries ([`backend/eval/retrieval_eval.json`](backend/eval/retrieval_eval.json)) over 225 indexed principles:
 
-| Strategy | Recall@5 | Recall@10 | Avg Latency (ms) | Missed Queries |
-|---|---:|---:|---:|---|
-| PostgreSQL FTS (`tsvector`) | 75.0% | 75.0% | 16.1 | `q-01`, `q-02`, `q-10` |
-| `pgvector` (`bge-small-en-v1.5`) | 95.0% | 100.0% | 57.6 | None |
-| **Hybrid (FTS + Vector + RRF)** | **100.0%** | **100.0%** | **69.3** | **None** |
+| Strategy | Recall@1 | Recall@3 | Recall@5 | Recall@10 | Avg Latency (ms) | Missed Queries |
+|---|---:|---:|---:|---:|---:|---|
+| PostgreSQL FTS (`tsvector`) | 65.0% | 75.0% | 75.0% | 75.0% | 37.4 | `q-01`, `q-02`, `q-10` |
+| `pgvector` (`bge-small-en-v1.5`) | 75.0% | 80.0% | 95.0% | 100.0% | 71.4 | None |
+| **Hybrid (FTS + Vector + RRF)** | **75.0%** | **85.0%** | **100.0%** | **100.0%** | **85.1** | **None** |
 
 **Takeaway:** Pure keyword search is fast (`16.1 ms`) but misses paraphrased queries (e.g., *"comfortable reading width"* for *line length*, or *"phones"* for *small screens*). Combining FTS and `pgvector` with RRF lifts both **Recall@5** and **Recall@10** to **100%** while keeping retrieval under `70 ms` on CPU.
 
