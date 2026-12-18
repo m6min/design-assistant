@@ -11,4 +11,4 @@ RUN uv sync --frozen --no-dev
 RUN uv run python -c "from app.retrieval.embeddings import embed_text; embed_text('warmup')"
 
 EXPOSE 8000
-CMD ["sh", "-c", "uv run alembic upgrade head && uv run python -m ingest.load && uv run python -m ingest.dedupe && uv run uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+CMD ["sh", "-c", "uv run alembic upgrade head && uv run python -m ingest.load && uv run python -m ingest.dedupe && uv run uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
