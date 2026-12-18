@@ -29,7 +29,7 @@ def evaluate_retriever(name: str, retriever: Retriever, cases: list[dict]) -> di
 
         for k in KS:
             recalls[k].append(recall_at_k(retrieved_ids, expected, k=k))
-        if recalls[10][-1] < 1.0:
+        if recalls[max(KS)][-1] < 1.0:
             missed.append(case["id"])
 
     n = len(cases) or 1
