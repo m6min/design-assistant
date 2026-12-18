@@ -22,6 +22,7 @@ class Settings(BaseSettings):
     retriever: str = "fake"  # fake | hybrid
 
     max_input_code_kb: int = 30
+    self_ping_url: str = ""
 
     @property
     def cors_origins_list(self) -> list[str]:
