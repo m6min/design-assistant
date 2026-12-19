@@ -48,7 +48,6 @@
     color: var(--on-accent);
   }
 
-  .btn-secondary,
   .showcase-nav-link {
     background: rgba(34, 38, 34, 0.9);
   }
@@ -193,15 +192,14 @@ body {
 }
 
 .btn-secondary {
-  background: rgba(237, 243, 232, 0.9);
-  color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
   border: 1.5px solid var(--ink);
 }
 
 .btn-secondary:hover {
-  background: var(--ink);
-  color: var(--bg);
   transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(40, 43, 40, 0.14);
 }
 
 /* ---------------- Landing Hero ---------------- */
