@@ -253,6 +253,7 @@ body {
   position: relative;
   z-index: 1;
   width: 100%;
+  min-width: 0;
   max-width: 56rem;
   text-align: left;
   display: flex;
@@ -265,7 +266,7 @@ body {
   font-family: "Syne", system-ui, sans-serif;
   font-weight: 800;
   font-style: normal;
-  font-size: clamp(2rem, 6.2vw, 5.25rem);
+  font-size: clamp(1.65rem, 6.2vw, 5.25rem);
   line-height: 1.05;
   letter-spacing: -0.04em;
   white-space: nowrap;
@@ -815,6 +816,7 @@ iframe {
 
 @media (max-width: 640px) {
   .landing {
+    padding: 2rem 1.25rem;
     background-size: 36px 36px;
   }
 
