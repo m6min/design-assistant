@@ -24,6 +24,7 @@ class Settings(BaseSettings):
     max_input_code_kb: int = 30
     self_ping_url: str = ""
 
+    daily_request_limit: int = 100
     @property
     def cors_origins_list(self) -> list[str]:
         return [origin.strip() for origin in self.cors_origins.split(",") if origin.strip()]
