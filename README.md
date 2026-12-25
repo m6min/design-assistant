@@ -124,6 +124,16 @@ Docker Compose waits for PostgreSQL (`pg_isready`), automatically runs Alembic m
 - **Benchmarks & Showcase:** http://localhost:8080/showcase.html
 - **Backend API:** http://localhost:8000/docs
 
+### CLI Usage
+
+You can also generate or refine standalone HTML files directly from the terminal without starting the web server:
+
+```bash
+cd backend
+uv run design-assistant generate "Create a minimal coffee hero section" -o hero.html
+uv run design-assistant edit "Improve spacing and contrast" --html hero.html -o refined.html
+```
+
 ---
 
 ## Knowledge Base Sources
@@ -145,6 +155,7 @@ design-assistant/
 ├── backend/
 │   ├── app/
 │   │   ├── main.py              # FastAPI app, CORS, dev StaticFiles
+│   │   ├── cli.py               # argparse CLI (generate / edit -> standalone HTML)
 │   │   ├── pipeline.py          # brief -> retrieval -> selector -> codegen -> checks
 │   │   ├── api/                 # /api/health, /api/generate, /api/edit
 │   │   ├── core/                # config, Groq/Fake LLM client, DB session, rate limiter
